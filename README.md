@@ -10,10 +10,11 @@ This is a static site. Serve this folder over HTTP so the browser can load the W
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000/). GitHub Pages publishes the root of `main`. Keep the `CNAME` file in place for the apex domain.
+Open [localhost:8000](http://127.0.0.1:8000/). GitHub Pages publishes the root of `pages`, the default branch. Keep the `CNAME` file in place for the apex domain.
 
 ## Controls
 
+- On the cover, choose the skater, computer, guitar, controller or tofu sticker to jump to a story. The skateboard itself opens the 3D model.
 - [Deck lab](https://fritzseitz.com/#deck) supports drag, touch and arrow keys. Change the graphic, kickflip the deck or separate the parts with **Explode**. Reset restores the view.
 - Arrow keys move between features. Escape closes the current view. Use the backtick key to open the terminal.
 - [Music](https://fritzseitz.com/#music) controls the soundtrack. Each pad toggles a step. Sound starts only on request.

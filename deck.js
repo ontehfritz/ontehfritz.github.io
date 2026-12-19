@@ -291,7 +291,7 @@
     };
   }
 
-  let pitch=-.49, yaw=.51, split=0, lift=0, pointer, paint, raf;
+  let pitch=-.49, yaw=.51, split=0, lift=0, pointer, paint, raf, goal;
   const degrees = value => Math.round((value*360/tau)%360) + '°';
   function draw() {
     if (!lab.open || !paint) return;
@@ -302,6 +302,7 @@
 
   function transition(x,y,duration,distance,flip=false) {
     cancelAnimationFrame(raf);
+    goal = { pitch:x%tau, yaw:y%tau, split:distance };
     const a=pitch, b=yaw, c=split, start=performance.now();
     const reduced = matchMedia('(prefers-reduced-motion:reduce)').matches;
     function frame(time) {
@@ -315,6 +316,7 @@
       if(t<1) raf=requestAnimationFrame(frame);
       else {
         pitch%=tau; yaw%=tau;
+        goal = null;
         $('flip').disabled=false;
       }
     }
@@ -336,14 +338,22 @@
     if (matchMedia('(prefers-reduced-motion:reduce)').matches) transition(pitch+Math.PI,yaw,0,0);
     else transition(pitch+tau,yaw,900,0,true);
   });
-  function manual() {
+  function manual(finish = false) {
     cancelAnimationFrame(raf);
+    // Closing or grabbing a moving board must leave the hardware in the
+    // position promised by the Assemble/Explode button.
+    if (goal) {
+      split = goal.split;
+      if (finish) { pitch = goal.pitch; yaw = goal.yaw; }
+      goal = null;
+    }
     $('flip').disabled=false;
     lift=0;
   }
   canvas.addEventListener('pointerdown', e => {
     if(pointer || e.button!==0) return;
     manual();
+    draw();
     canvas.setPointerCapture(e.pointerId);
     pointer={id:e.pointerId,x:e.clientX,y:e.clientY};
   });
@@ -370,7 +380,7 @@
     draw();
   });
   new ResizeObserver(draw).observe(canvas);
-  lab.addEventListener('close',manual);
+  lab.addEventListener('close',()=>{ pointer=null; manual(true); });
   canvas.addEventListener('webglcontextlost',e=>{ e.preventDefault(); manual(); });
   canvas.addEventListener('webglcontextrestored',()=>{ paint=createRenderer();draw(); });
   window.DeckLab = {
