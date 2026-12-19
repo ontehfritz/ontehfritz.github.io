@@ -68,7 +68,7 @@ nav { gap:clamp(22px,3vw,58px);margin-left:9% }
 .collage a { position:absolute;display:grid;place-items:center }
 .collage a span { opacity:0;transform:translateY(6px);padding:.45em .7em;background:var(--yellow);color:var(--ink);box-shadow:4px 4px var(--ink);text-transform:uppercase;font:600 clamp(11px,1vw,16px) var(--mono);white-space:nowrap }
 .collage a:is(:focus-visible,:hover) span { opacity:1;transform:rotate(-6deg) }
-.skater { inset:1% 19% 2% 32% }
+.skater { inset:1% 17.5% 2% 29.5% }
 .monitor { right:0;top:14%;height:29%;width:16% }
 .guitar { right:0;bottom:0;height:27%;width:16% }
 .sticker { right:2%;top:51%;height:22%;width:14% }
