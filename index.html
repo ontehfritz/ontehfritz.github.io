@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0b0b">
   <title>Fritz Seitz — Staff Software Engineer, Skater &amp; Musician</title>
-  <meta name="description" content="I’m Fritz Seitz. I’m a dad and a staff software engineer. I skate four days a week and make music as Garbage IN Garbage OUT.">
+  <meta name="description" content="I’m Fritz Seitz, a dad, skateboarder and staff software engineer. I make music as Garbage IN Garbage OUT.">
   <link rel="canonical" href="https://fritzseitz.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fritzseitz.com/">
   <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
-  <meta property="og:description" content="My family, four days a week on a skateboard, my music as Garbage IN Garbage OUT and the software I’ve built.">
-  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=4">
-  <meta property="og:image:alt" content="Skate zine illustration of Fritz in his orange hoodie doing a 50-50 grind on a ledge.">
+  <meta property="og:description" content="Skate or die! A personal zine about my family, skateboarding, my music as Garbage IN Garbage OUT and the software I’ve built.">
+  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=5">
+  <meta property="og:image:alt" content="Skate zine illustration of Fritz in his orange hoodie doing a 50-50 grind on a round rail.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/fs.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/fritz-cover.webp?v=4" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/fritz-cover.webp?v=5" fetchpriority="high">
   <link rel="preload" as="image" href="assets/masthead.webp">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script defer src="zine.js?v=2"></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script defer src="zine.js?v=5"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -49,7 +49,7 @@
   <main id="content">
     <section class="cover" aria-labelledby="name">
       <div class="collage">
-        <img src="assets/fritz-cover.webp?v=4" width="1774" height="887" fetchpriority="high" alt="A skate zine illustration of me in an orange hoodie, grinding both trucks along a steel-edged ledge.">
+        <img src="assets/fritz-cover.webp?v=5" width="1774" height="887" fetchpriority="high" alt="A skate zine illustration of me in an orange hoodie, grinding both trucks along a round steel rail.">
         <a class="skater" href="#skate"><span>Why I skate</span></a>
         <a class="monitor" href="#code"><span>My code</span></a>
         <a class="guitar" href="#music"><span>My music</span></a>
@@ -76,8 +76,25 @@
           <h2 id="about-title">Hey, I’m Fritz<span>.</span></h2>
           <p>I love that first photo. That’s me in the middle with my kids. In the second one, I just about made it into the frame.</p>
           <p>I’m Gen X. I love computers, I still have a soft spot for the Super Nintendo, and <em>Hackers</em> is one of my favourite movies.</p>
-          <p id="tofu">I’m vegan, and I’ll say this to anyone who’ll listen. <strong>Tofu is amazing.</strong></p>
-          <a class="more" href="#skate">Four days a week on my board <svg class="icon down"><use href="#arrow"/></svg></a>
+          <p id="tofu">
+            <span>I’m vegan, <strong>tofu is amazing.</strong></span>
+            <button class="spin-tofu" aria-label="Turn the tofu block" title="Give the tofu a spin" disabled>
+              <span class="curd" aria-hidden="true">
+                <span class="front">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+                    <path stroke-width="4.5" d="M8 11l11 9m-2-11L9 22m21-11 10 9m-1-12L29 22"/>
+                    <path stroke-width="2.6" fill="#fff9eb" d="M7 27Q23 35 41 25C37 43 16 46 7 27Z"/>
+                    <path stroke-width="1.8" d="M16 30l3 9m6-8 1 9m6-11 2 8"/>
+                  </svg>
+                </span>
+                <span class="right"></span>
+                <span class="back">TOFU</span>
+                <span class="left-side"></span>
+                <span class="top"></span>
+              </span>
+            </button>
+          </p>
+          <a class="more" href="#skate">Skate or die! <svg class="icon down"><use href="#arrow"/></svg></a>
         </div>
         <figure class="photos" aria-label="Family album">
           <div class="prints" id="photos">
@@ -97,14 +114,14 @@
       <div class="wrap spread">
         <div class="copy">
           <div class="tag"><i></i>02 <b>//</b> Skateboarding</div>
-          <h2 id="skate-title">Four days<br>a week<span>.</span></h2>
-          <p>That’s how often I skate. I’m obsessed. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
+          <h2 id="skate-title">Skate <br>or die<span>!</span></h2>
+          <p>Skateboarding is part of who I am. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
           <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend squeezing in a few more tries before we get kicked out. Seeing somebody my age still ripping that hard keeps me going.</p>
           <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
         </div>
         <figure class="skate-print">
           <img src="assets/fritz-sequence.webp" width="1122" height="1402" loading="lazy" alt="A three-frame screenprint of me in red, skating over a concrete barrier.">
-          <img class="scribble" src="assets/annotation.webp" alt="" loading="lazy">
+          <img class="scribble" src="assets/skate-or-die.webp" alt="" loading="lazy">
           <figcaption>Skate art based on my portraits</figcaption>
         </figure>
       </div>

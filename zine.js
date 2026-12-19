@@ -68,6 +68,25 @@ album.addEventListener('keydown', e => {
   }
 });
 
+// One turn on entry. With reduced motion, only a deliberate press changes faces.
+const tofu = document.querySelector('.spin-tofu');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let angle = 0;
+function turnTofu() {
+  angle += reducedMotion.matches ? 180 : 360;
+  tofu.style.setProperty('--turn', angle + 'deg');
+}
+tofu.disabled = false;
+tofu.addEventListener('click', turnTofu);
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const reveal = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.intersectionRatio >= .75)) return;
+    reveal.disconnect();
+    if (!angle && !reducedMotion.matches) turnTofu();
+  }, {threshold: .75});
+  reveal.observe(tofu);
+}
+
 // Only a deliberate track choice asks SoundCloud to start playback.
 // The player stays mounted when readers move to another section.
 let player = document.querySelector('#player');

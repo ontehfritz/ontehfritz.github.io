@@ -104,7 +104,38 @@ h2 { font:1000 clamp(48px,5.25vw,96px)/.92 DM,Arial,sans-serif;letter-spacing:-.
 .more .icon { color:var(--yellow) }
 .more:hover { transform:translateY(-3px);color:var(--yellow) }
 .paper .more:hover { color:#a42811 }
+#tofu { display:flex;align-items:center;gap:.7em;scroll-margin-top:32vh;margin-block:-.5em .35em }
+#tofu strong { white-space:nowrap }
 #tofu:target strong { background:var(--yellow) }
+.spin-tofu {
+  --size:clamp(40px,3.6vw,60px);
+  --radius:calc(var(--size) / 2);
+  width:calc(var(--size) * 1.9);height:calc(var(--size) * 1.8);
+  flex:none;position:relative;display:grid;place-items:center;color:var(--ink);
+  filter:drop-shadow(1px 2px 0 #fff9e9) drop-shadow(2px 3px 0 #181310);
+}
+.spin-tofu:disabled { cursor:default }
+.spin-tofu:enabled:is(:hover,:focus-visible) { transform:translateY(-3px) rotate(6deg) }
+.curd {
+  position:relative;display:block;width:var(--size);height:var(--size);
+  transform-style:preserve-3d;
+  transform:rotateZ(-8deg) rotateX(-21deg) rotateY(calc(-30deg + var(--turn,0deg)));
+  transition:transform 1.7s cubic-bezier(.22,.65,.26,1);
+}
+.curd > span {
+  position:absolute;inset:0;backface-visibility:hidden;
+  background:#ffedc7 url(assets/curd.svg) center/cover;
+  border:2px solid var(--ink);border-radius:9%;
+}
+.curd .front { transform:translateZ(var(--radius)) }
+.curd svg { width:100%;height:100% }
+.curd .right { transform:rotateY(90deg) translateZ(var(--radius));background-color:#d8a86f }
+.curd .back {
+  transform:rotateY(180deg) translateZ(var(--radius));display:grid;place-items:center;
+  font-size:calc(var(--size) * .32);font-weight:1000;letter-spacing:-.05em;
+}
+.curd .left-side { transform:rotateY(-90deg) translateZ(var(--radius));background-color:#f4cd92 }
+.curd .top { transform:rotateX(90deg) translateZ(var(--radius));background-color:#fff9de }
 #about .copy,#music .copy { grid-column:2;grid-row:1 }
 .photos { width:95%;position:relative;margin-inline:auto;transform:rotate(-3deg);background:#fffbee;color:#161511;box-shadow:0 14px 22px #38180944;padding:clamp(9px,1vw,18px);padding-bottom:4px }
 .photos:before,.skate-print:before {
