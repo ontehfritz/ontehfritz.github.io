@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-print="press">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0a">
+  <meta name="description" content="Fritz Seitz, staff engineer and lifelong computer nerd. I skate four days a week, play heavy guitar, make electronic music and love the SNES. Tofu rules.">
+  <title>Fritz Seitz — Staff Engineer, Skateboarder & Musician</title>
+  <link rel="canonical" href="https://fritzseitz.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fritzseitz.com/">
+  <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
+  <meta property="og:description" content="Skateboarding, software, heavy guitar, synths, the SNES and really good tofu.">
+  <meta property="og:image" content="https://fritzseitz.com/assets/share.jpg">
+  <meta property="og:image:alt" content="Fritz Seitz in white and yellow lettering next to a skateboard in midair at night.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/fs.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/press-cover.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/masthead.webp">
+  <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script defer src="sound.js"></script>
+  <script defer src="arcade.js"></script>
+  <script defer src="deck.js"></script>
+  <script defer src="zine.js"></script>
+</head>
+<body id="home">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="terminal-icon" viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m9 0h9"/></symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="github-icon" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.39.96.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11.06 11.06 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path stroke-width="3" d="M7.5 7.5h.01m9 0h.01m-9 9h.01m9 0h.01M12 12h.01"/></symbol>
+  </svg>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap top-inner">
+      <a class="logo" href="#home" aria-label="Fritz Seitz home"><img src="assets/fs.svg" width="62" height="48" alt=""></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#about">About</a>
+        <a href="#skate">Skate</a>
+        <a href="#code">Code</a>
+        <a href="#music">Music</a>
+        <a href="#arcade">Arcade</a>
+        <a href="#tofu">Tofu</a>
+      </nav>
+      <div class="utilities">
+        <button class="sound-btn needs-js" data-play title="Play or stop the site soundtrack" aria-pressed="false">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span>Sound <span data-status>off</span></span>
+        </button>
+        <a class="gh-link" aria-label="Fritz on GitHub" href="https://github.com/ontehfritz" rel="me">
+          <svg class="ico"><use href="#github-icon"/></svg>
+        </a>
+        <button class="menu-btn needs-js" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="cover-art" aria-hidden="true">
+        <img class="cover-photo" src="assets/press-cover.webp" width="1860" height="845" alt="" fetchpriority="high">
+        <div class="halftone"></div>
+        <div class="pcb"></div>
+      </div>
+      <div class="wrap cover-inner">
+        <div class="cover-copy">
+          <div class="issue mono"><i class="slashes"></i>Personal zine <span>//</span> Issue 01</div>
+          <h1 id="cover-title"><img src="assets/masthead.webp" width="1525" height="1031" alt="Fritz Seitz" fetchpriority="high"></h1>
+          <p class="lede">Staff engineer. Skateboarder. Musician.<br>Gen X. Vegan. Raised on 16-bit.</p>
+          <div class="actions">
+            <a href="#issues" class="btn primary">Explore the zine <svg class="ico down"><use href="#arrow"/></svg></a>
+            <a href="#terminal" class="btn ghost needs-js"><svg class="ico"><use href="#terminal-icon"/></svg>Terminal</a>
+          </div>
+        </div>
+      </div>
+      <a href="#deck" class="board-hit needs-js" aria-label="Open the interactive skateboard" tabindex="-1"></a>
+      <a href="#deck" class="inspect needs-js">
+        <span class="target" aria-hidden="true"></span>
+        <span class="trace" aria-hidden="true"></span>
+        <span class="inspect-label mono"><svg viewBox="0 0 24 24" class="ico"><path d="M12 2 22 7.5v9L12 22 2 16.5v-9ZM2 7.5l10 5.6 10-5.6M12 13v9"/></svg>Inspect in 3D</span>
+      </a>
+      <div class="tear" aria-hidden="true"></div>
+    </section>
+
+    <section class="wrap issues" id="issues" aria-labelledby="issues-title">
+      <div class="section-header">
+        <h2 id="issues-title"><i class="slashes"></i>In this issue</h2>
+        <div class="rule"></div>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+      <div class="contents">
+        <a class="story" href="#skate">
+          <img src="assets/sequence.webp" alt="" width="880" height="1100">
+          <span class="index mono">01</span><strong>Skate</strong><svg class="ico up-right"><use href="#arrow"/></svg>
+        </a>
+        <a class="story" href="#code">
+          <img src="assets/code.webp" alt="" width="1080" height="720">
+          <span class="index mono">02</span><strong>Code</strong><svg class="ico up-right"><use href="#arrow"/></svg>
+        </a>
+        <a class="story" href="#music">
+          <img src="assets/music.webp" alt="" width="1080" height="720">
+          <span class="index mono">03</span><strong>Music</strong><svg class="ico up-right"><use href="#arrow"/></svg>
+        </a>
+        <a class="story" href="#arcade">
+          <img src="assets/arcade.webp" alt="" width="1080" height="720">
+          <span class="index mono">04</span><strong>Arcade</strong><svg class="ico up-right"><use href="#arrow"/></svg>
+        </a>
+        <a class="story" href="#tofu">
+          <img src="assets/tofu.webp" alt="" width="1080" height="720">
+          <span class="index mono">05</span><strong>Tofu</strong><svg class="ico up-right"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap bio" aria-labelledby="bio-title">
+      <div class="bio-art">
+        <div aria-hidden="true" class="dots"></div>
+        <a href="#tofu" aria-label="Meet the tofu behind the sticker"><img src="assets/sticker.webp" alt="A grinning block of tofu doing an ollie" loading="lazy"></a>
+      </div>
+      <div class="bio-copy">
+        <div class="mono issue"><i class="slashes"></i>About me</div>
+        <h2 id="bio-title">Hey, I’m Fritz<span>.</span></h2>
+        <p>I’m a staff software engineer and a Gen X computer nerd. I love writing code, talking through how systems work and building teams that like doing both.</p>
+        <p>I skate four days a week. I’ve been playing heavy guitar for years, and I can lose an entire evening to a synth and a groovebox. I’m vegan, I love my SNES, and <em>Hackers</em> is still one of my favourite movies.</p>
+        <p>This is my little corner of the web. Turn the sound on, mess with the beat, or try to beat your high score.</p>
+        <div class="social">
+          <a href="https://github.com/ontehfritz">GitHub <svg class="ico up-right"><use href="#arrow"/></svg></a>
+          <a href="https://www.linkedin.com/in/fritz-fredrick-seitz-8a15194/" rel="me">LinkedIn <svg class="ico up-right"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <div id="articles">
+      <article id="skate" data-title="Skate">
+        <div class="chapter">
+          <h2>Four days <br>a week<span>.</span></h2>
+          <p>That’s how often I skate. I’m obsessed. Give me a board, a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
+          <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend sneaking in a few more tries before we get kicked out. Having somebody my age still ripping that hard keeps me progressing.</p>
+          <a class="open-deck needs-js mono" href="#deck">Inspect the 3D board <svg class="ico up-right"><use href="#arrow"/></svg></a>
+          <div class="widget line-maker needs-js">
+            <div class="widget-top"><h3 class="mono">Session roulette</h3>
+              <select id="spot" aria-label="Choose a skate spot"><option>Flatground</option><option>Ledge</option><option>Transition</option></select>
+            </div>
+            <ol id="tricks" aria-live="polite" aria-atomic="true"></ol>
+            <button class="btn primary small" id="roll"><svg class="ico"><use href="#dice"/></svg>New line</button>
+          </div>
+        </div>
+      </article>
+      <article id="code" data-title="Code">
+        <div class="chapter">
+          <h2>Always building<span>.</span></h2>
+          <p>I’m a staff engineer. I work with systems, code and people, and I still get a kick out of making a computer draw something on the screen.</p>
+          <p>Here are three projects from the part of my brain that grew up playing video games.</p>
+          <div class="projects">
+            <a href="https://github.com/ontehfritz/Maze"><span><b>Maze</b>A maze generator and solver for the console</span><svg class="ico up-right"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/ontehfritz/gungnir"><span><b>gungnir</b>A procedural game engine</span><svg class="ico up-right"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/ontehfritz/MonoGameOfLife"><span><b>MonoGameOfLife</b>Conway’s Game of Life, ported from SDL to MonoGame</span><svg class="ico up-right"><use href="#arrow"/></svg></a>
+          </div>
+          <a class="btn primary small needs-js" href="#terminal"><svg class="ico"><use href="#terminal-icon"/></svg>Open terminal</a>
+        </div>
+      </article>
+      <article id="music" data-title="Music">
+        <div class="chapter">
+          <h2>Riffs &amp; circuits<span>.</span></h2>
+          <p>I’ve played heavy guitar for years. Straight edge hardcore, thrash, death metal. Give me a palm-muted riff and a fast right hand.</p>
+          <p>I make electronic music too. A synth, a groovebox and a few blinking lights and I’m gone. Here’s a little machine you can play.</p>
+          <div class="widget groovebox needs-js">
+            <div class="widget-top"><h3 class="mono">FS–08</h3>
+              <select id="preset" aria-label="Choose a sound pattern"><option>Night ride</option><option>Thrash</option><option>Bit crush</option></select>
+              <button class="text-button" id="reset-beat">Reset</button>
+            </div>
+            <div id="sequencer" aria-label="Eight-step sequencer" role="group"></div>
+            <div class="transport">
+              <button class="btn primary small" data-play aria-pressed="false" aria-label="Play groovebox"><span class="transport-icon"></span><span data-status>Play</span></button>
+              <label class="tempo">Tempo <input id="tempo" type="range" min="80" max="200" step="1" value="116"><output for="tempo" id="bpm">116 BPM</output></label>
+            </div>
+            <p class="hint">Tap the pads to edit the site soundtrack.</p>
+          </div>
+        </div>
+      </article>
+      <article id="arcade" data-title="Arcade">
+        <div class="chapter">
+          <h2>One more run<span>.</span></h2>
+          <p>I’m Gen X. My idea of a perfect controller is still the one that came with the Super Nintendo. Here’s my ode to the 16-bit era.</p>
+          <div class="widget game needs-js">
+            <div class="widget-top mono"><h3>Night Shift</h3><span>Best <b id="best">0000</b></span></div>
+            <canvas id="game" width="360" height="180" tabindex="0" role="button" aria-label="Night Shift. Press Space, Enter or tap to jump. Avoid traffic cones and collect tofu."></canvas>
+            <div class="game-controls">
+              <button id="start" class="btn primary small">Start game</button>
+              <button id="pause" class="text-button" disabled>Pause</button>
+              <div class="points mono" aria-live="off">Score <b id="score">0000</b></div>
+            </div>
+            <p class="hint" id="game-help" aria-live="polite">Tap or press Space to ollie over cones. Grab the tofu for 50 points.</p>
+          </div>
+        </div>
+      </article>
+      <article id="tofu" data-title="Tofu">
+        <div class="chapter">
+          <h2>Tofu rules<span>.</span></h2>
+          <p>I’m vegan. My case for tofu starts with a crispy edge, a soft middle and a little chili oil. Try this after a skate.</p>
+          <div class="widget recipe">
+            <div class="widget-top"><h3 class="mono">Crispy tofu</h3>
+              <select id="flavour" class="needs-js" aria-label="Choose a glaze"><option>Chili crisp</option><option>Maple ginger</option><option>Garlic lime</option></select>
+            </div>
+            <ol>
+              <li>Pat a 400 g block of extra-firm tofu dry. Tear into bite-size chunks. Toss with 2 tbsp cornstarch and a pinch of salt.</li>
+              <li>Heat 2 tbsp neutral oil in a wide pan over medium-high heat. Fry in a single layer, turning until crisp all over, about 10–12 minutes.</li>
+              <li id="glaze" aria-live="polite">Take off the heat. Toss with 1 tbsp vegan chili crisp, 1 tbsp soy sauce and 1 tsp rice vinegar. Finish with scallions and sesame.</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+    </div>
+    <dialog id="reader" aria-labelledby="chapter-name">
+      <div class="reader-top">
+        <span class="mono"><span id="chapter-no"></span> &nbsp; // &nbsp; <b id="chapter-name"></b></span>
+        <button class="sound-btn mini-sound" data-play title="Play or stop the site soundtrack" aria-pressed="false">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span>Sound <span data-status>off</span></span>
+        </button>
+        <button class="close" aria-label="Close feature" autofocus><svg class="ico"><use href="#close-icon"/></svg></button>
+      </div>
+      <div class="spread">
+        <div class="full-photo"><img alt="" id="feature-photo"><img class="annotation" alt="" src="assets/annotation.webp" loading="lazy"></div>
+        <div id="feature" tabindex="-1"></div>
+      </div>
+      <div class="reader-foot">
+        <a id="prev"><svg class="ico left"><use href="#arrow"/></svg> <span></span></a>
+        <div id="pages"></div>
+        <a id="next"><span></span> <svg class="ico"><use href="#arrow"/></svg></a>
+      </div>
+    </dialog>
+    <dialog id="deck" aria-labelledby="deck-title">
+      <div class="reader-top">
+        <span class="mono" id="deck-title"><i class="slashes"></i>FS–01 &nbsp; // &nbsp; Deck lab</span>
+        <button class="close" aria-label="Close deck lab" autofocus><svg class="ico"><use href="#close-icon"/></svg></button>
+      </div>
+      <div id="studio">
+        <canvas tabindex="0" id="board" aria-label="3D skateboard model. Drag or use the arrow keys to rotate it."></canvas>
+        <div class="readout mono" aria-hidden="true">X <span id="tilt"></span> &nbsp; Y <span id="yaw"></span></div>
+        <span class="drag-note mono" id="gesture">Drag to rotate</span>
+      </div>
+      <div class="lab-controls">
+        <label class="graphic"><span class="mono">Graphic</span>
+          <select id="deck-art" aria-label="Board graphic">
+            <option value="press">Press run</option>
+            <option value="traces">Circuit</option>
+          </select>
+        </label>
+        <button id="flip" class="btn primary small">Kickflip</button>
+        <button id="parts" class="btn ghost small" aria-pressed="false">Explode</button>
+        <button id="reset-view" class="text-button">Reset</button>
+      </div>
+    </dialog>
+    <dialog id="shell" aria-labelledby="shell-title">
+      <div class="reader-top">
+        <span class="mono" id="shell-title"><svg class="ico"><use href="#terminal-icon"/></svg>fritz@ontehfritz <span>~/zine</span></span>
+        <button class="close" aria-label="Close terminal"><svg class="ico"><use href="#close-icon"/></svg></button>
+      </div>
+      <div class="screen">
+        <div class="ascii" aria-hidden="true">█▀▀ █▀█ █ ▀█▀ ▀█   █▀ █▀▀ █ ▀█▀ ▀█<br>█▀  █▀▄ █  █  █▄   ▄█ ██▄ █  █  █▄</div>
+        <p>Personal terminal · Issue 01<br>Type <strong>help</strong> for commands or pick one below.</p>
+        <div id="log" role="log" aria-label="Terminal output"></div>
+        <form id="prompt">
+          <label for="command">fritz:~$</label>
+          <input id="command" aria-label="Terminal command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" enterkeyhint="go" autofocus>
+          <button aria-label="Run command" class="run">↵</button>
+        </form>
+      </div>
+      <div class="quick-commands">
+        <button>help</button><button>whoami</button><button>ls</button><button>music</button><button>arcade</button><button>clear</button>
+      </div>
+    </dialog>
+  </main>
+  <footer><div class="wrap foot">
+    <a class="logo" href="#home" aria-label="Fritz Seitz home"><img src="assets/fs.svg" alt="" width="45" height="35"></a>
+    <span class="mono">© 2026 Fritz Seitz</span>
+    <a href="https://github.com/ontehfritz/ontehfritz.github.io" class="source">View source <svg class="ico up-right"><use href="#arrow"/></svg></a>
+    <a href="#home">Back to top <svg class="ico up"><use href="#arrow"/></svg></a>
+  </div></footer>
+  <div class="notice" role="status" hidden></div>
+</body>
+</html>
