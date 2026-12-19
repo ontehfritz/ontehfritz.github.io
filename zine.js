@@ -95,6 +95,7 @@
     $('#chapter-name').textContent = active.dataset.title;
     $('#chapter-no').textContent = String(index + 1).padStart(2, '0');
     $('#feature-photo').src = $('.story[href="' + hash + '"] img').src;
+    if (active.id !== 'skate') $('#feature-detail').src = 'assets/' + active.id + '.webp';
     for (const [direction, offset] of [['prev', -1], ['next', 1]]) {
       const chapter = chapters[(index + offset + chapters.length) % chapters.length];
       const link = $('#' + direction);
