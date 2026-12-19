@@ -8,7 +8,7 @@
 - [About me](https://fritzseitz.com/#about) opens with my kids and me. The family album has six photos with metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
 - [Skate or die!](https://fritzseitz.com/#skate) is about what skating means to me. The rail grind on the cover and the three-frame print are AI illustrations based on my portraits.
-- [Garage session](https://fritzseitz.com/#session) is footage of a friend and me taking turns on a ledge. I’m in red. Play the full video or choose a trick to jump to my run. English captions are available.
+- [Garage session](https://fritzseitz.com/#session) is a solo edit of five tricks on the same ledge. Watch the whole clip or jump straight to a trick. English captions are available.
 - [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choose a song to load it in the SoundCloud player. Use the direct link if the embed is blocked.
 - [Software](https://fritzseitz.com/#code) features [demarkus](https://github.com/latebit-io/demarkus) and related projects at [Latebit](https://github.com/latebit-io). Tap the graph to replay the flow of knowledge and metadata through demarkus. The graph stays still with reduced motion enabled.
 
