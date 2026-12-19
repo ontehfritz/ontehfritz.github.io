@@ -5,7 +5,7 @@
 ## Inside the zine
 
 - The skater, computer, guitar and tofu sticker on the cover jump to their stories.
-- [About me](https://fritzseitz.com/#about) opens with my kids and me, followed by a selfie and the whole family at graduation. The photos have their metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
+- [About me](https://fritzseitz.com/#about) opens with my kids and me. The family album has six photos with metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
 - [Skate or die!](https://fritzseitz.com/#skate) is about what skating means to me. The rail grind on the cover and the three-frame print are AI illustrations based on my portraits.
 - [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choose a song to load it in the SoundCloud player. Use the direct link if the embed is blocked.
