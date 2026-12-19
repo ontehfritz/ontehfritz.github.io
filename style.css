@@ -180,6 +180,14 @@ h2 { font:1000 clamp(48px,5.25vw,96px)/.92 DM,Arial,sans-serif;letter-spacing:-.
 #track-link:hover { color:#b02916 }
 
 #code h2 { font-size:clamp(36px,4.2vw,76px) }
+.knowledge { position:relative;width:min(100%,clamp(355px,29vw,440px));margin:0 0 1em }
+.knowledge svg { display:block;width:100%;font:600 14px var(--mono);text-anchor:middle }
+.knowledge button { position:absolute;inset:0;width:100% }
+.knowledge:has(button:is(:hover,:focus-visible)) .hub text { fill:var(--yellow) }
+.signals { stroke-dashoffset:1 }
+@media(prefers-reduced-motion:reduce) {
+  .knowledge button,.signals { display:none }
+}
 .social { gap:26px }
 .repository { position:relative;transform:rotate(2deg);color:white;background:var(--ink);padding:10px;box-shadow:7px 7px #a1210a; }
 .repository img { width:100%;height:clamp(160px,16vw,260px);object-fit:cover;object-position:50% 40% }

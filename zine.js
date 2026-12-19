@@ -78,13 +78,32 @@ function turnTofu() {
 }
 tofu.disabled = false;
 tofu.addEventListener('click', turnTofu);
-if ('IntersectionObserver' in window && !reducedMotion.matches) {
+function onFirstView(element, play) {
+  if (!('IntersectionObserver' in window) || reducedMotion.matches) return;
   const reveal = new IntersectionObserver(entries => {
     if (!entries.some(entry => entry.intersectionRatio >= .75)) return;
     reveal.disconnect();
-    if (!angle && !reducedMotion.matches) turnTofu();
+    if (!reducedMotion.matches) play();
   }, {threshold: .75});
-  reveal.observe(tofu);
+  reveal.observe(element);
+}
+onFirstView(tofu, () => { if (!angle) turnTofu(); });
+
+// A single round trip between people and agents, with the same paths visible at rest.
+const graph = document.querySelector('.knowledge');
+const signals = graph.querySelectorAll('.signals g');
+const replay = graph.querySelector('button');
+if (replay.animate) {
+  let flow = [];
+  function showFlow() {
+    flow.forEach(animation => animation.cancel());
+    flow = Array.from(signals, (signal, i) => signal.animate({strokeDashoffset: [1, -101]}, {
+      delay: i * 450, duration: 2000, iterations: 2, direction: 'alternate', easing: 'ease-in-out'
+    }));
+  }
+  replay.hidden = false;
+  replay.addEventListener('click', showFlow);
+  onFirstView(graph, () => { if (!flow.length) showFlow(); });
 }
 
 // Only a deliberate track choice asks SoundCloud to start playback.

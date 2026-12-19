@@ -18,8 +18,8 @@
   <link rel="preload" as="image" href="assets/fritz-cover.webp?v=5" fetchpriority="high">
   <link rel="preload" as="image" href="assets/masthead.webp">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=5">
-  <script defer src="zine.js?v=5"></script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script defer src="zine.js?v=6"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -156,7 +156,56 @@
           <div class="tag"><i></i>04 <b>//</b> Software engineering</div>
           <h2 id="code-title">Code <span>&amp;</span><br>collaboration<span>.</span></h2>
           <p>I’m a staff software engineer. I love writing code, talking through how a system should work and building teams where people teach each other.</p>
-          <p>My main projects live at Latebit. One I’m especially excited about is <strong>demarkus</strong>. When I come back to a piece of code six months later, I want to know why we built it that way. With demarkus, my team and our AI tools can keep those decisions in a shared notebook.</p>
+          <p><strong>demarkus</strong> is my passion project at Latebit. What I love about agentic engineering is connecting information so knowledge flows between people and AI agents.</p>
+          <div class="knowledge">
+            <svg viewBox="0 0 370 126" role="img" aria-label="People and AI agents share knowledge through demarkus, connecting code and notes.">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                <path d="M40 59 78 15 134 15 185 63 235 111 287 105 262 79 275 39 298 16 330 59M78 15 90 47 94 84 40 59M94 84 81 103 145 96 185 63 224 31 298 16M134 15 90 47M235 111 262 79" stroke-width="1" stroke-dasharray="2 2"/>
+                <path id="people-agents" d="M40 59 90 47 185 63 262 79 330 59" pathLength="100"/>
+                <path id="code-notes" d="M134 15 94 84 185 63 275 39 235 111" pathLength="100"/>
+              </g>
+              <g stroke="currentColor" stroke-width="2.3" fill="var(--cream)">
+                <circle cx="78" cy="15" r="4"/><circle cx="287" cy="105" r="4"/>
+                <circle cx="90" cy="47" r="5"/><circle cx="262" cy="79" r="5"/>
+                <g fill="currentColor">
+                  <circle cx="81" cy="103" r="2"/><circle cx="145" cy="96" r="2"/>
+                  <circle cx="298" cy="16" r="2"/><circle cx="224" cy="31" r="2"/>
+                  <circle cx="94" cy="84" r="4"/><circle cx="275" cy="39" r="4"/>
+                </g>
+                <g fill="var(--orange)">
+                  <circle cx="134" cy="15" r="7"/><circle cx="235" cy="111" r="7"/>
+                </g>
+              </g>
+              <g class="signals" fill="none" stroke-linecap="round" stroke-dasharray=".1 105">
+                <g>
+                  <use href="#people-agents" stroke="currentColor" stroke-width="12"/>
+                  <use href="#people-agents" stroke="var(--yellow)" stroke-width="8"/>
+                </g>
+                <g>
+                  <use href="#code-notes" stroke="currentColor" stroke-width="12"/>
+                  <use href="#code-notes" stroke="var(--yellow)" stroke-width="8"/>
+                </g>
+              </g>
+              <g stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round">
+                <circle cx="40" cy="59" r="21" fill="var(--yellow)"/>
+                <circle cx="330" cy="59" r="21" fill="#b1ff72"/>
+                <circle cx="36" cy="54" r="4.5"/>
+                <path d="M27 68a9 9 0 0 1 18 0M45 50a4 4 0 0 1 0 8M47 61q6 1 6 7"/>
+                <rect x="318" y="52" width="24" height="16" rx="4"/>
+                <path d="M330 52v-5m-5 12v3m10-3v3M315 58v4m30-4v4"/>
+              </g>
+              <g fill="currentColor">
+                <text x="40" y="99">People</text><text x="329" y="99">AI agents</text>
+                <text x="165" y="20">Code</text><text x="200" y="116">Notes</text>
+                <g class="hub" transform="rotate(-4 185 63)">
+                  <path fill="#c4381b" d="M133 51h110v32H133z"/>
+                  <path d="M128 46h111l-2 7 3 8-2 16-110 1 2-7-2-12 2-4z"/>
+                  <text x="184" y="68" fill="#b1ff72" font-size="19">demarkus</text>
+                </g>
+              </g>
+            </svg>
+            <button type="button" aria-label="Replay the knowledge flow" title="Replay the knowledge flow" hidden></button>
+          </div>
           <div class="social">
             <a class="more" href="https://github.com/latebit-io">Latebit on GitHub <svg class="icon out"><use href="#arrow"/></svg></a>
             <a class="more" href="https://www.linkedin.com/in/fritz-fredrick-seitz-8a15194/" rel="me">LinkedIn <svg class="icon out"><use href="#arrow"/></svg></a>

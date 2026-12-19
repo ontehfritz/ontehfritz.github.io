@@ -9,7 +9,7 @@
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
 - [Skate or die!](https://fritzseitz.com/#skate) is about what skating means to me. The rail grind on the cover and the three-frame print are AI illustrations based on my portraits. The two family pictures in the album are photographs with metadata removed.
 - [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choose a song to load it in the SoundCloud player. Use the direct link if the embed is blocked.
-- [Software](https://fritzseitz.com/#code) features [demarkus](https://github.com/latebit-io/demarkus) and related projects at [Latebit](https://github.com/latebit-io).
+- [Software](https://fritzseitz.com/#code) features [demarkus](https://github.com/latebit-io/demarkus) and related projects at [Latebit](https://github.com/latebit-io). Tap the graph to replay how knowledge flows between people and AI agents. The graph stays still with reduced motion enabled.
 
 ## Run locally
 
