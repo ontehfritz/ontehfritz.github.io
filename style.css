@@ -60,14 +60,18 @@ nav { gap:clamp(22px,3vw,58px);margin-left:9% }
   mask-image:radial-gradient(ellipse 31% 64% at 0 0,black,transparent);
 }
 .collage { position:absolute;right:0;top:50%;transform:translateY(-50%);width:84%;aspect-ratio:2 }
-.collage img { width:100%;height:100%;object-fit:cover;object-position:right center;mask-image:linear-gradient(90deg,transparent,#000 29%),linear-gradient(0deg,transparent,#000 3% 97%,transparent);mask-composite:intersect }
+.collage img {
+  width:100%;height:100%;object-fit:cover;object-position:right center;
+  mask-image:linear-gradient(78deg,transparent 17%,#000 29%),linear-gradient(0deg,transparent,#000 1.8% 98%,transparent);
+  mask-composite:intersect;
+}
 .collage a { position:absolute;display:grid;place-items:center }
 .collage a span { opacity:0;transform:translateY(6px);padding:.45em .7em;background:var(--yellow);color:var(--ink);box-shadow:4px 4px var(--ink);text-transform:uppercase;font:600 clamp(11px,1vw,16px) var(--mono);white-space:nowrap }
 .collage a:is(:focus-visible,:hover) span { opacity:1;transform:rotate(-6deg) }
-.skater { inset:5% 25% 3% 32% }
-.monitor { right:1%;top:16%;height:20%;width:13% }
-.guitar { right:0;bottom:3%;height:22%;width:10% }
-.sticker { right:11%;top:59%;height:17%;width:12% }
+.skater { inset:1% 19% 2% 32% }
+.monitor { right:0;top:14%;height:29%;width:16% }
+.guitar { right:0;bottom:0;height:27%;width:16% }
+.sticker { right:2%;top:51%;height:22%;width:14% }
 .intro { position:relative;pointer-events:none;display:flex;flex-direction:column;justify-content:center;min-height:clamp(540px,44vw,900px);padding-block:clamp(38px,3.4vw,72px) clamp(46px,4.3vw,88px) }
 .identity,.lead { width:min(37vw,660px);pointer-events:auto }
 .tag { gap:12px;text-transform:uppercase;font:600 clamp(12px,.94vw,16px)/1.28 var(--mono);letter-spacing:.11em }
@@ -236,7 +240,6 @@ footer a .icon { color:var(--yellow) }
   .button { font-size:12px;gap:9px;padding:0 14px }
   .intro { min-height:min(540px,54vw);padding-block:38px 48px }
   .collage { width:82% }
-  .collage img { mask-image:linear-gradient(90deg,transparent,#000 24%),linear-gradient(0deg,transparent,#000 3% 96%,transparent);mask-composite:intersect }
   .spread { gap:7vw }
   .photos { width:94% }
   .photos .tofu { left:-11%;bottom:-8%;width:20% }
@@ -247,6 +250,7 @@ footer a .icon { color:var(--yellow) }
   #skate h2 { font-size:6.8vw }
 }
 @media(max-width:920px) {
+  .collage { width:79% }
   .wrap { --gutter:4vw }
   .tag { font-size:11px;gap:8px }
   .button { font-size:11px;padding-inline:12px;min-height:46px }
@@ -276,7 +280,7 @@ footer a .icon { color:var(--yellow) }
   :root,.wrap { --gutter:5.6vw }
   .cover { display:grid;grid-template-columns:100%;grid-template-rows:auto auto }
   .collage { grid-column:1;grid-row:1;position:relative;top:0;transform:none;margin-left:-28%;width:128%;height:auto;aspect-ratio:2 }
-  .collage img { mask-image:linear-gradient(0deg,transparent,#000 3%) }
+  .collage img { mask-image:linear-gradient(0deg,transparent,#000 1.8%) }
   .collage a span { font-size:10px }
   .intro { grid-column:1;grid-row:2;min-height:auto;margin-top:2.5vw;padding-block:0 52px }
   .identity,.lead { width:100% }
