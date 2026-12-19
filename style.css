@@ -117,7 +117,17 @@ h1 img { width:100%;height:auto }
 .bio { display:grid; grid-template-columns:.85fr 1.15fr; align-items:center; gap:clamp(44px,5vw,112px); padding:clamp(52px,6vw,124px) 3vw; border-block:1px solid var(--line) }
 .bio-art { position:relative; display:grid; place-items:center; isolation:isolate }
 .bio-art .dots { position:absolute; width:135%; height:130%;z-index:-1; background:radial-gradient(circle at center,#c3ff00 1.3px,transparent 1.7px) 0 0/7px 7px; opacity:.6;mask-image:radial-gradient(ellipse closest-side,black 22%,transparent 97%);transform:rotate(-6deg) }
-.bio-art a { width:86%; max-width:410px; transform:rotate(-9deg) }
+.snapshots { position:relative; width:min(77%,380px); margin:28px 0; background:var(--paper); padding:9px; color:var(--ink); transform:rotate(-5deg); box-shadow:1px 9px 30px #000b }
+.snapshots::before,.snapshots::after { content:"";position:absolute;inset:0;z-index:-1;background:var(--paper);box-shadow:0 3px 12px #0004 }
+.snapshots::before { transform:rotate(10deg);background:var(--lime) }
+.snapshots::after { transform:rotate(3deg) }
+#prints img { width:100%; aspect-ratio:1 / 1; height:auto; object-fit:cover; animation:turn-print .35s ease-out }
+@keyframes turn-print { from { transform:perspective(600px) rotateY(-17deg) translateX(-6%); opacity:.5 } }
+#turn-photo { display:flex; align-items:center; gap:7px; width:100%; padding:12px 5px 4px; min-height:44px; font-size:clamp(10px,1vw,13px) }
+#turn-photo::before { content:""; position:absolute; inset:0 }
+#turn-photo span { margin-right:auto }
+#turn-photo:hover .ico { transform:translateX(3px) }
+.bio-art a { position:absolute; width:40%; top:-10%; right:-18%; transform:rotate(9deg) }
 .bio-art a:hover { transform:rotate(4deg) translateY(-10px) }
 .bio-art img { width:100%; filter:drop-shadow(-8px 12px 1px #0008) }
 .bio h2 { font-size:clamp(48px,5vw,100px); margin:20px 0 26px }
@@ -286,7 +296,7 @@ select { cursor:pointer; background:#191b1a; font-size:11px; padding:7px 9px; bo
   .story .index { top:14px; left:14px; font-size:12px }
   .bio { grid-template-columns:1fr;gap:36px;padding-block:40px }
   .bio-art { grid-row:2 }
-  .bio-art a { width:min(63%,300px) }
+  .snapshots { width:min(74%,310px) }
   .bio-art .dots { width:100%;height:120% }
   .bio h2 { font-size:clamp(37px,10.5vw,60px); margin-block:15px 20px }
   .foot { min-height:85px;gap:15px }

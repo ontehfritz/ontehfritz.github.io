@@ -121,7 +121,17 @@
     <section id="about" class="wrap bio" aria-labelledby="bio-title">
       <div class="bio-art">
         <div aria-hidden="true" class="dots"></div>
-        <a href="#tofu" aria-label="Meet the tofu behind the sticker"><img src="assets/sticker.webp" alt="A grinning block of tofu doing an ollie" loading="lazy"></a>
+        <div class="snapshots">
+          <div id="prints" aria-live="polite" aria-atomic="true">
+            <img src="assets/frame-8226.webp" alt="Fritz smiling in an orange Spitfire hoodie" loading="lazy" width="1200" height="900">
+            <img src="assets/frame-8227.webp" alt="Fritz in his hoodie by a parking garage" loading="lazy" width="1200" height="900" hidden>
+            <img src="assets/frame-8274.webp" alt="Fritz squinting in the afternoon sun" loading="lazy" width="1200" height="900" hidden>
+          </div>
+          <button class="mono needs-js" id="turn-photo" aria-controls="prints">
+            <span aria-hidden="true">01 / 03</span> Next photo <svg class="ico"><use href="#arrow"/></svg>
+          </button>
+          <a href="#tofu" aria-label="Meet the tofu behind the sticker"><img src="assets/sticker.webp" alt="A grinning block of tofu doing an ollie" loading="lazy"></a>
+        </div>
       </div>
       <div class="bio-copy">
         <div class="mono issue"><i class="slashes"></i>About me</div>

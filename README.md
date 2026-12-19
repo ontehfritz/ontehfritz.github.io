@@ -24,7 +24,7 @@ Open [localhost:8000](http://127.0.0.1:8000/). GitHub Pages publishes the root o
 
 - `deck.js` constructs the skateboard and its hardware, and shades them in WebGL 2. The cover uses separately rendered artwork so it loads immediately, even on devices without WebGL.
 - `zine.js` handles navigation, the local terminal, session lines and recipe options. `sound.js` synthesizes the music with Web Audio. `arcade.js` draws the game on a 2D canvas.
-- The cover and feature art are AI-generated illustrations and photo-style renders. The skaters are illustrative. The bio and project links are personal.
+- The cover and feature art are AI-generated illustrations and photo-style renders. The skaters are illustrative. The three photos in [About](https://fritzseitz.com/#about) are real. Click the stack to flip through them.
 - DM Sans and IBM Plex Mono are served locally under their [respective](assets/dm-sans-license.txt) [licenses](assets/plex-mono-license.txt).
 
 ## Quick check

@@ -18,6 +18,16 @@
   let launchElement;
   let noticeTimer;
 
+  const prints = [...document.querySelectorAll('#prints img')];
+  let photo = 0;
+  $('#turn-photo').addEventListener('click', () => {
+    prints[photo].hidden = true;
+    photo = (photo + 1) % prints.length;
+    prints[photo].hidden = false;
+    $('#turn-photo span').textContent = [photo + 1, prints.length]
+      .map(n => String(n).padStart(2, '0')).join(' / ');
+  });
+
   window.showNotice = (message) => {
     const notice = $('.notice');
     (document.querySelector('dialog[open]') || document.body).append(notice);
