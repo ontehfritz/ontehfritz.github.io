@@ -1,37 +1,27 @@
 # Fritz Seitz · Issue 01
 
-[**fritzseitz.com**](https://fritzseitz.com/) is my interactive skate zine. The cover opens a real-time skateboard model. Inside are skate lines, a few public projects, a drum machine, a little skate game and a crispy tofu recipe.
+[**fritzseitz.com**](https://fritzseitz.com/) is my personal skate zine. I’m a dad, a skateboarder and a staff software engineer. I make music as [Garbage IN Garbage OUT](https://soundcloud.com/garbageingarbageout).
 
-## Open the site
+## Inside the zine
 
-This is a static site. Serve this folder over HTTP so the browser can load the WebGL textures. No build, package manager or keys are needed.
+- The skater, computer, guitar and tofu sticker on the cover jump to their stories.
+- [About me](https://fritzseitz.com/#about) opens with my kids and me. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
+- [Skating](https://fritzseitz.com/#skate) is about why I skate four days a week. The cover and three-frame print are AI illustrations based on my portraits. The five pictures in the album are photographs with metadata removed.
+- [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choose a song to load it in the SoundCloud player. Use the direct link if the embed is blocked.
+- [Software](https://fritzseitz.com/#code) includes two of my music projects and a .NET background worker.
+
+## Run locally
+
+The site uses static HTML, CSS and JavaScript. Serve the repository root and visit [localhost](http://127.0.0.1:8000/).
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000/). GitHub Pages publishes the root of `pages`, the default branch. Keep the `CNAME` file in place for the apex domain.
+GitHub Pages publishes the root of the `pages` branch. Keep `CNAME` and `.nojekyll` in place.
 
-## Controls
+## Update a recording
 
-- On the cover, choose the skater, computer, guitar, controller or tofu sticker to jump to a story. The skateboard itself opens the 3D model.
-- [Deck lab](https://fritzseitz.com/#deck) supports drag, touch and arrow keys. Change the graphic, kickflip the deck or separate the parts with **Explode**. Reset restores the view.
-- Arrow keys move between features. Escape closes the current view. Use the backtick key to open the terminal.
-- [Music](https://fritzseitz.com/#music) controls the soundtrack. Each pad toggles a step. Sound starts only on request.
-- [Night Shift](https://fritzseitz.com/#arcade) uses Space or a tap to ollie. Press P to pause. The best score stays in this browser.
-- [Skate](https://fritzseitz.com/#skate) and [Tofu](https://fritzseitz.com/#tofu) have selectors for spots and glazes.
+Each track in `index.html` has a public SoundCloud link, a numeric `data-track` ID, a title and a duration. When changing the opening track, update the first row, the iframe URL and title, and the direct link together. Leave autoplay off on page load. The track links also work without JavaScript.
 
-## Source and artwork
-
-- `deck.js` constructs the skateboard and its hardware, and shades them in WebGL 2. The cover uses separately rendered artwork so it loads immediately, even on devices without WebGL.
-- `zine.js` handles navigation, the local terminal, session lines and recipe options. `sound.js` synthesizes the music with Web Audio. `arcade.js` draws the game on a 2D canvas.
-- The cover and feature art are AI-generated illustrations and photo-style renders. The skaters are illustrative. The three photos in [About](https://fritzseitz.com/#about) are real. Click the stack to flip through them.
-- DM Sans and IBM Plex Mono are served locally under their [respective](assets/dm-sans-license.txt) [licenses](assets/plex-mono-license.txt).
-
-## Quick check
-
-```sh
-for file in *.js; do node --check "$file" || exit 1; done
-```
-
-Before publishing, open the cover on desktop and mobile, inspect both graphics, try the sequencer and game, and check that Back and Escape close a feature.
+The site serves [DM Sans](assets/dm-sans-license.txt) and [IBM Plex Mono](assets/plex-mono-license.txt) locally.
