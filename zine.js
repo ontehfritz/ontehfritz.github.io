@@ -89,7 +89,7 @@ function onFirstView(element, play) {
 }
 onFirstView(tofu, () => { if (!angle) turnTofu(); });
 
-// A single round trip between people and agents, with the same paths visible at rest.
+// Knowledge and metadata each make one round trip through demarkus.
 const graph = document.querySelector('.knowledge');
 const signals = graph.querySelectorAll('.signals g');
 const replay = graph.querySelector('button');
