@@ -18,8 +18,8 @@
   <link rel="preload" as="image" href="assets/fritz-cover.webp?v=5" fetchpriority="high">
   <link rel="preload" as="image" href="assets/masthead.webp">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=7">
-  <script defer src="zine.js?v=6"></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script defer src="zine.js?v=8"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -121,7 +121,7 @@
           <h2 id="skate-title">Skate <br>or die<span>!</span></h2>
           <p>Skateboarding is part of who I am. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
           <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend squeezing in a few more tries before we get kicked out.</p>
-          <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
+          <a class="more" href="#session">Watch us skate <svg class="icon down"><use href="#arrow"/></svg></a>
         </div>
         <figure class="skate-print">
           <img src="assets/fritz-sequence.webp" width="1122" height="1402" loading="lazy" alt="A three-frame screenprint of me in red, skating over a concrete barrier.">
@@ -129,6 +129,26 @@
           <figcaption>Skate art based on my portraits</figcaption>
         </figure>
       </div>
+      <figure class="wrap session" id="session">
+        <video id="garage" width="1280" height="720" controls playsinline preload="none"
+          poster="assets/garage-session.webp" src="assets/garage-session.mp4"
+          aria-label="Fritz Seitz in red and a friend taking turns skating a ledge in a parking garage">
+          <track kind="captions" srclang="en" label="English" src="assets/garage-session.vtt">
+          <a href="assets/garage-session.mp4">Watch the garage session</a>
+        </video>
+        <figcaption>
+          <div class="tag"><i></i> Fritz Seitz <b>//</b> I’m in red</div>
+          <h3>Garage session<span>.</span></h3>
+          <div class="runs" role="group" aria-label="Jump to my tricks">
+            <a href="assets/garage-session.mp4#t=2.36" data-end="4.4"><time datetime="PT3S">0:03</time> Frontside 180</a>
+            <a href="assets/garage-session.mp4#t=7.40" data-end="9.12"><time datetime="PT8S">0:08</time> Backside 180</a>
+            <a href="assets/garage-session.mp4#t=13.16" data-end="15.11"><time datetime="PT14S">0:14</time> Backside pop shove-it</a>
+            <a href="assets/garage-session.mp4#t=15.20" data-end="18.1"><time datetime="PT16S">0:16</time> Frontside pop shove-it</a>
+            <a href="assets/garage-session.mp4#t=21.36" data-end="24.47"><time datetime="PT22S">0:22</time> Heelflip</a>
+          </div>
+          <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
+        </figcaption>
+      </figure>
     </section>
     <section id="music" aria-labelledby="music-title">
       <div class="wrap spread">

@@ -106,6 +106,30 @@ if (replay.animate) {
   onFirstView(graph, () => { if (!flow.length) showFlow(); });
 }
 
+// The links include a little run-up before each trick and also work without JS.
+const garage = document.querySelector('#garage');
+const runs = Array.from(document.querySelectorAll('.runs a'), link => ({
+  link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
+}));
+for (const {link, start} of runs) {
+  link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || garage.error) return;
+    e.preventDefault();
+    garage.scrollIntoView({block:'nearest', behavior:'instant'});
+    garage.currentTime = start;
+    garage.play().catch(error => {
+      if (error.name !== 'AbortError') garage.focus();
+    });
+  });
+}
+garage.addEventListener('timeupdate', () => {
+  const t = garage.currentTime;
+  for (const {link, start, end} of runs) {
+    if (t >= start && t < end) link.setAttribute('aria-current', 'time');
+    else link.removeAttribute('aria-current');
+  }
+});
+
 // Only a deliberate track choice asks SoundCloud to start playback.
 // The player stays mounted when readers move to another section.
 let player = document.querySelector('#player');
