@@ -11,11 +11,11 @@
   <meta property="og:url" content="https://fritzseitz.com/">
   <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
   <meta property="og:description" content="My family, four days a week on a skateboard, my music as Garbage IN Garbage OUT and the software I’ve built.">
-  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg">
+  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=3">
   <meta property="og:image:alt" content="Skate zine illustration of Fritz in his orange hoodie doing an ollie.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/fs.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/fritz-cover.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/fritz-cover.webp?v=3" fetchpriority="high">
   <link rel="preload" as="image" href="assets/masthead.webp">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=2">
@@ -41,7 +41,7 @@
       </nav>
       <div class="links">
         <a class="listen" href="https://soundcloud.com/garbageingarbageout" rel="me"><svg class="icon"><use href="#waves"/></svg>SoundCloud</a>
-        <a class="github" href="https://github.com/ontehfritz" rel="me" aria-label="Fritz on GitHub"><svg class="icon"><use href="#github-icon"/></svg></a>
+        <a class="github" href="https://github.com/latebit-io" aria-label="My projects at Latebit on GitHub"><svg class="icon"><use href="#github-icon"/></svg></a>
         <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu" hidden><span></span><span></span></button>
       </div>
     </div>
@@ -49,7 +49,7 @@
   <main id="content">
     <section class="cover" aria-labelledby="name">
       <div class="collage">
-        <img src="assets/fritz-cover.webp" width="1774" height="887" fetchpriority="high" alt="A skate zine illustration of me in an orange hoodie, ollieing over a ledge.">
+        <img src="assets/fritz-cover.webp?v=3" width="1774" height="887" fetchpriority="high" alt="A skate zine illustration of me in an orange hoodie, ollieing over a ledge.">
         <a class="skater" href="#skate"><span>Why I skate</span></a>
         <a class="monitor" href="#code"><span>My code</span></a>
         <a class="guitar" href="#music"><span>My music</span></a>
@@ -83,9 +83,6 @@
           <div class="prints" id="photos">
             <img src="assets/fritz-and-kids.webp" width="1520" height="1140" alt="Me with my kids, holding an orange hoodie." data-caption="Me and my kids">
             <img src="assets/family.webp" width="1520" height="1140" loading="lazy" alt="A family selfie with me peeking into the lower left corner." data-caption="Just made it in">
-            <img src="assets/frame-8226.webp" width="1200" height="900" loading="lazy" alt="Me smiling in my orange Spitfire hoodie." data-caption="The orange hoodie">
-            <img src="assets/frame-8227.webp" width="1200" height="900" loading="lazy" alt="Another portrait of me in the orange hoodie." data-caption="One more take">
-            <img src="assets/frame-8274.webp" width="1200" height="900" loading="lazy" alt="Me grinning and squinting in bright sunlight." data-caption="Into the sun">
           </div>
           <figcaption hidden>
             <span class="caption" aria-live="polite" aria-atomic="true"><span id="count"></span><span id="caption"></span></span>
@@ -142,24 +139,24 @@
           <div class="tag"><i></i>04 <b>//</b> Software engineering</div>
           <h2 id="code-title">Code <span>&amp;</span><br>collaboration<span>.</span></h2>
           <p>I’m a staff software engineer. I love writing code, talking through how a system should work and building teams where people teach each other.</p>
-          <p>Music keeps turning up in my code, too. I built LoopINLoopOUT as a place for people to share the pieces of a track so somebody else could remix it.</p>
+          <p>My main projects live at Latebit. One I’m especially excited about is <strong>demarkus</strong>. When I come back to a piece of code six months later, I want to know why we built it that way. With demarkus, my team and our AI tools can keep those decisions in a shared notebook.</p>
           <div class="social">
-            <a class="more" href="https://github.com/ontehfritz">GitHub <svg class="icon out"><use href="#arrow"/></svg></a>
+            <a class="more" href="https://github.com/latebit-io">Latebit on GitHub <svg class="icon out"><use href="#arrow"/></svg></a>
             <a class="more" href="https://www.linkedin.com/in/fritz-fredrick-seitz-8a15194/" rel="me">LinkedIn <svg class="icon out"><use href="#arrow"/></svg></a>
           </div>
         </div>
         <div class="repository">
           <img src="assets/print-code.webp" width="627" height="627" loading="lazy" alt="">
           <div class="projects">
-            <h3>ontehfritz <span>~/projects</span></h3>
-            <a href="https://github.com/ontehfritz/loopinloopout">
-              <span><b>LoopINLoopOUT</b>Samples, loops and stems for remixing</span><svg class="icon out"><use href="#arrow"/></svg>
+            <h3>latebit-io <span>~/projects</span></h3>
+            <a href="https://github.com/latebit-io/demarkus">
+              <span><b>demarkus</b>A project notebook for teams and AI agents</span><svg class="icon out"><use href="#arrow"/></svg>
             </a>
-            <a href="https://github.com/ontehfritz/bsharp">
-              <span><b>bsharp</b>Friendly competition for making music</span><svg class="icon out"><use href="#arrow"/></svg>
+            <a href="https://github.com/latebit-io/demarkus-library">
+              <span><b>demarkus-library</b>A web app for reading and exploring those notes</span><svg class="icon out"><use href="#arrow"/></svg>
             </a>
-            <a href="https://github.com/ontehfritz/SuperSimpleWorker">
-              <span><b>SuperSimpleWorker</b>A background job runner for .NET and Mono</span><svg class="icon out"><use href="#arrow"/></svg>
+            <a href="https://github.com/latebit-io/demarkus-pi-memory">
+              <span><b>demarkus-pi-memory</b>Local project memory for the pi coding agent</span><svg class="icon out"><use href="#arrow"/></svg>
             </a>
           </div>
         </div>
@@ -169,7 +166,7 @@
   <footer><div class="wrap bar">
     <a class="logo" href="#home" aria-label="Fritz Seitz home"><img src="assets/fs.svg" alt="" width="45" height="35"></a>
     <span>© 2026 Fritz Seitz</span>
-    <a href="https://github.com/ontehfritz/ontehfritz.github.io">View source <svg class="icon out"><use href="#arrow"/></svg></a>
+    <a href="https://github.com/latebit-io">Latebit on GitHub <svg class="icon out"><use href="#arrow"/></svg></a>
     <a href="#home">Back to top <svg class="icon up"><use href="#arrow"/></svg></a>
   </div></footer>
 </body>
