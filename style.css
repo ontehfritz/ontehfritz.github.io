@@ -166,9 +166,9 @@ h2 { font:1000 clamp(48px,5.25vw,96px)/.92 DM,Arial,sans-serif;letter-spacing:-.
 #music h2 { font-size:clamp(43px,5.1vw,88px) }
 #music h2 span { color:var(--orange) }
 .recordings { transform:rotate(-1deg);background:var(--cream);box-shadow:7px 7px #dc361d;padding:10px;color:var(--ink) }
-.sleeve { height:clamp(124px,12vw,222px);position:relative;overflow:hidden }
-.sleeve img { width:100%;height:100%;object-fit:cover;object-position:center 45% }
-.sleeve .tag { position:absolute;bottom:13%;left:-3px;padding:7px 14px;background:var(--ink);color:var(--cream);transform:rotate(-3deg) }
+.sleeve { position:relative }
+.sleeve img { width:100% }
+.sleeve .tag { position:absolute;top:-13px;left:-5px;padding:6px 11px;background:var(--ink);color:var(--cream);transform:rotate(-3deg) }
 .playlist { background:#fff; }
 #player { width:100%;border:none;display:block }
 .tracks a { display:grid;grid-template-columns:auto 1fr auto;gap:17px;align-items:center;padding:13px 14px; border-top:1px solid #0003;line-height:1.3;font-size:clamp(15px,1.14vw,20px) }
@@ -236,6 +236,7 @@ footer a .icon { color:var(--yellow) }
   .copy h2 { margin:19px 0 24px }
   #code h2 { font-size:4vw }
   #music h2 { font-size:4.95vw }
+  .sleeve .tag { top:-16px;padding:5px 8px;letter-spacing:.04em }
   .caption { flex-direction:column;gap:4px;align-items:flex-start }
   .photos figcaption { padding-left:9% }
   .tracks span,.tracks time { font-size:12px }
