@@ -11,15 +11,15 @@
   <meta property="og:url" content="https://fritzseitz.com/">
   <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
   <meta property="og:description" content="Skate or die! A personal zine about my family, skateboarding, my music as Garbage IN Garbage OUT and the software I’ve built.">
-  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=7">
-  <meta property="og:image:alt" content="Fritz Seitz in a red T-shirt, arms out for balance as he lands a backside 180 in a parking garage.">
+  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=8">
+  <meta property="og:image:alt" content="Fritz Seitz, Issue 01. A cutout of me landing a backside 180 in a parking garage, with a frame from my skate video taped to the cover.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/fs.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/fritz-cover.webp?v=7" fetchpriority="high">
   <link rel="preload" as="image" href="assets/masthead.webp">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=10">
-  <script defer src="zine.js?v=8"></script>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script defer src="zine.js?v=9"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -34,10 +34,10 @@
     <div class="wrap bar">
       <a href="#home" class="logo" aria-label="Fritz Seitz home"><img src="assets/fs.svg" width="62" height="48" alt=""></a>
       <nav id="nav" aria-label="Main">
-        <a href="#about">About me</a>
-        <a href="#skate">Skating</a>
-        <a href="#music">Music</a>
-        <a href="#code">Software</a>
+        <a href="#about"><small aria-hidden="true">01</small>About me</a>
+        <a href="#skate"><small aria-hidden="true">02</small>Skating</a>
+        <a href="#music"><small aria-hidden="true">03</small>Music</a>
+        <a href="#code"><small aria-hidden="true">04</small>Software</a>
       </nav>
       <div class="links">
         <a class="listen" href="https://soundcloud.com/garbageingarbageout" rel="me"><svg class="icon"><use href="#waves"/></svg>SoundCloud</a>
@@ -54,10 +54,20 @@
         <a class="monitor" href="#code"><span>My code</span></a>
         <a class="guitar" href="#music"><span>My music</span></a>
         <a class="sticker" href="#tofu"><span>Tofu!</span></a>
+        <a class="tape" href="#session" aria-label="Play my garage session">
+          <img src="assets/frontside-shove.webp" width="536" height="424" alt="">
+          <b>Play tape</b>
+        </a>
       </div>
       <div class="wrap intro">
         <div class="identity">
-          <div class="tag"><i></i>Personal zine <b>//</b> Issue 01</div>
+          <div class="issue">
+            <b>No. 01</b>
+            <span>Volume One<br>Digital edition</span>
+            <button class="edition" type="button" aria-label="Switch to the black and white photocopy edition" hidden>
+              <span>B&amp;W copy</span><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 5h16l-4-4M19 11H3l4 4"/></svg>
+            </button>
+          </div>
           <h1 id="name"><img src="assets/masthead.webp" width="1525" height="1031" alt="Fritz Seitz" fetchpriority="high"></h1>
         </div>
         <div class="lead">
@@ -72,9 +82,10 @@
     <section id="about" class="paper" aria-labelledby="about-title">
       <div class="wrap spread">
         <div class="copy">
-          <div class="tag"><i></i>01 <b>//</b> About me</div>
+          <div class="folio"><b>01</b> About me</div>
           <h2 id="about-title">Hey, I’m Fritz<span>.</span></h2>
-          <p>I love that first photo. That’s me in the middle with my kids. In the second one, I just about made it into the frame. In the third, we got the whole family in.</p>
+          <p>My wife is <strong>Viara</strong>. <a class="family-link" href="https://julianseitz.com/">Julian<svg class="icon out"><use href="#arrow"/></svg></a> and <a class="family-link" href="https://raynorseitz.com/">Raynor<svg class="icon out"><use href="#arrow"/></svg></a> are my sons, and <strong>Keva</strong> is my daughter.</p>
+          <p>I love that first photo with my kids. I barely made it into the second one. By the third, we got the whole family in.</p>
           <p>I’m Gen X. I love computers, I still have a soft spot for the Super Nintendo, and <em>Hackers</em> is one of my favourite movies.</p>
           <p id="tofu">
             <span>I’m vegan, <strong>tofu is amazing.</strong></span>
@@ -117,8 +128,8 @@
     <section id="skate" aria-labelledby="skate-title">
       <div class="wrap spread">
         <div class="copy">
-          <div class="tag"><i></i>02 <b>//</b> Skateboarding</div>
-          <h2 id="skate-title">Skate <br>or die<span>!</span></h2>
+          <div class="folio"><b>02</b> Skateboarding</div>
+          <h2 id="skate-title"><span>Skate</span> <br>or <span>die!</span></h2>
           <p>Skateboarding is part of who I am. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
           <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend squeezing in a few more tries before we get kicked out.</p>
           <a class="more" href="#session">Watch me skate <svg class="icon down"><use href="#arrow"/></svg></a>
@@ -140,11 +151,11 @@
           <div class="tag"><i></i> Fritz Seitz <b>//</b> Five tricks</div>
           <h3>Garage session<span>.</span></h3>
           <div class="runs" role="group" aria-label="Jump to my tricks">
-            <a href="assets/fritz-garage.mp4#t=0" data-end="2"><time datetime="PT0S">0:00.0</time> Frontside 180</a>
-            <a href="assets/fritz-garage.mp4#t=2" data-end="3.5"><time datetime="PT2S">0:02.0</time> Backside 180</a>
-            <a href="assets/fritz-garage.mp4#t=3.5" data-end="5.3"><time datetime="PT3.5S">0:03.5</time> Backside pop shove-it</a>
-            <a href="assets/fritz-garage.mp4#t=5.3" data-end="7.5"><time datetime="PT5.3S">0:05.3</time> Frontside pop shove-it</a>
-            <a href="assets/fritz-garage.mp4#t=7.5" data-end="10.5"><time datetime="PT7.5S">0:07.5</time> Heelflip</a>
+            <a href="assets/fritz-garage.mp4#t=0" data-end="2"><img src="assets/frontside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Frontside 180</a>
+            <a href="assets/fritz-garage.mp4#t=2" data-end="3.5"><img src="assets/backside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT2S">0:02.0</time> Backside 180</a>
+            <a href="assets/fritz-garage.mp4#t=3.5" data-end="5.3"><img src="assets/backside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT3.5S">0:03.5</time> Backside pop shove-it</a>
+            <a href="assets/fritz-garage.mp4#t=5.3" data-end="7.5"><img src="assets/frontside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT5.3S">0:05.3</time> Frontside pop shove-it</a>
+            <a href="assets/fritz-garage.mp4#t=7.5" data-end="10.5"><img src="assets/heelflip.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT7.5S">0:07.5</time> Heelflip</a>
           </div>
           <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
         </figcaption>
@@ -153,7 +164,7 @@
     <section id="music" aria-labelledby="music-title">
       <div class="wrap spread">
         <div class="copy">
-          <div class="tag"><i></i>03 <b>//</b> My music</div>
+          <div class="folio"><b>03</b> My music</div>
           <h2 id="music-title">Garbage <span>IN</span><br>Garbage <span>OUT</span></h2>
           <p>I make music under the name <strong>Garbage IN Garbage OUT</strong>. I’ve played heavy guitar for years. I love straight edge hardcore, thrash and death metal. Give me a synth and a groovebox and I’ll spend all night making electronic music, too.</p>
           <a class="more" href="https://soundcloud.com/garbageingarbageout">All my music on SoundCloud <svg class="icon out"><use href="#arrow"/></svg></a>
@@ -179,7 +190,7 @@
     <section id="code" class="paper" aria-labelledby="code-title">
       <div class="wrap spread">
         <div class="copy">
-          <div class="tag"><i></i>04 <b>//</b> Software engineering</div>
+          <div class="folio"><b>04</b> Software engineering</div>
           <h2 id="code-title">Code <span>&amp;</span><br>collaboration<span>.</span></h2>
           <p>I’m a staff software engineer. I love writing code, talking through how a system should work and building teams where people teach each other.</p>
           <p><strong>demarkus</strong> is my passion project at Latebit. It’s all about the flow of knowledge and metadata.</p>
@@ -249,6 +260,7 @@
             <a href="https://github.com/latebit-io/nib">
               <span><b>nib</b>An AI agent for your terminal and code editor</span><svg class="icon out"><use href="#arrow"/></svg>
             </a>
+            <button class="ascii" hidden type="button" aria-label="Show the hidden message in plain text" aria-pressed="false"><b>HEX</b> <span>53 4B 41 54 45 20 4F 52 20 44 49 45 21</span></button>
           </div>
         </div>
       </div>

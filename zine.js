@@ -1,5 +1,13 @@
 'use strict';
 
+const edition = document.querySelector('.edition');
+edition.hidden = false;
+edition.addEventListener('click', () => {
+  const mono = document.body.classList.toggle('photocopy');
+  edition.querySelector('span').textContent = mono ? 'Colour' : 'B&W copy';
+  edition.setAttribute('aria-label', mono ? 'Switch to the colour edition' : 'Switch to the black and white photocopy edition');
+});
+
 // Each section has a permanent URL. The navigation also works without scripts.
 const menu = document.querySelector('#menu');
 const nav = document.querySelector('#nav');
@@ -111,11 +119,17 @@ const garage = document.querySelector('#garage');
 const runs = Array.from(document.querySelectorAll('.runs a'), link => ({
   link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
 }));
-for (const {link, start} of runs) {
+const tape = document.querySelector('.tape');
+for (const {link, start} of [{link:tape, start:0}, ...runs]) {
   link.addEventListener('click', e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || garage.error) return;
     e.preventDefault();
-    garage.scrollIntoView({block:'nearest', behavior:'instant'});
+    // Skip smooth scrolling so the first trick is visible from the cover.
+    if (link === tape) {
+      if (location.hash !== tape.hash) history.pushState(null, '', tape.hash);
+      garage.focus({preventScroll:true});
+    }
+    garage.scrollIntoView({block:link === tape ? 'center' : 'nearest', behavior:'instant'});
     garage.currentTime = start;
     garage.play().catch(error => {
       if (error.name !== 'AbortError') garage.focus();
@@ -128,6 +142,20 @@ garage.addEventListener('timeupdate', () => {
     if (t >= start && t < end) link.setAttribute('aria-current', 'time');
     else link.removeAttribute('aria-current');
   }
+});
+
+// A little printed message in the margin of the software column.
+const ascii = document.querySelector('.ascii');
+const message = ascii.querySelector('span');
+const hex = message.textContent;
+const phrase = String.fromCharCode(...hex.split(' ').map(byte => parseInt(byte, 16)));
+ascii.hidden = false;
+ascii.addEventListener('click', () => {
+  const reveal = ascii.getAttribute('aria-pressed') === 'false';
+  ascii.setAttribute('aria-pressed', String(reveal));
+  ascii.setAttribute('aria-label', reveal ? phrase + ' Show hexadecimal' : 'Show the hidden message in plain text');
+  ascii.querySelector('b').textContent = reveal ? 'ASCII' : 'HEX';
+  message.textContent = reveal ? phrase : hex;
 });
 
 // Only a deliberate track choice asks SoundCloud to start playback.
