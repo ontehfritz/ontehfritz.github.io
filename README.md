@@ -7,7 +7,8 @@
 - The cover layers a photo of me mid-trick over a printed garage backdrop. Tap me, the computer, the guitar or the tofu sticker to jump to the story behind it. Tap **Play tape** for the garage session.
 - [About me](https://fritzseitz.com/#about) opens with my kids and me. The family album has six photos with metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
-- [Skate or die!](https://fritzseitz.com/#skate) is about what skating means to me. The three-frame print is an AI illustration based on my portraits.
+- [Skate or die!](https://fritzseitz.com/#skate) has six of my skate photos. Open any print in the collage or the filmstrip and swipe or use the arrow keys to see the rest.
+- [Trick mix](https://fritzseitz.com/#mix) cuts three clips into one tape. Pick a frame to jump to the ledge slide, pole jam, wall plant, ollie up or 180 off.
 - [Garage session](https://fritzseitz.com/#session) is a solo edit of five tricks on the same ledge. Watch the whole clip or pick a frame from the contact sheet to replay that trick. English captions are available.
 - [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choosing a song loads it in SoundCloud and changes the CRT artwork, track number and duration. Use the direct link if the embed is blocked.
 - [Software](https://fritzseitz.com/#code) features [demarkus](https://github.com/latebit-io/demarkus) and related projects at [Latebit](https://github.com/latebit-io). Tap the graph to replay the flow of knowledge and metadata through demarkus. The graph stays still with reduced motion enabled.

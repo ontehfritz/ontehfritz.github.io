@@ -106,35 +106,88 @@ if (replay.animate) {
   onFirstView(graph, () => { if (!flow.length) showFlow(); });
 }
 
-// The links include a little run-up before each trick and also work without JS.
-const garage = document.querySelector('#garage');
-const runs = Array.from(document.querySelectorAll('.runs a'), link => ({
-  link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
-}));
-const tape = document.querySelector('.tape');
-for (const {link, start} of [{link:tape, start:0}, ...runs]) {
-  link.addEventListener('click', e => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || garage.error) return;
-    e.preventDefault();
-    // Skip smooth scrolling so the first trick is visible from the cover.
-    if (link === tape) {
-      if (location.hash !== tape.hash) history.pushState(null, '', tape.hash);
-      garage.focus({preventScroll:true});
-    }
-    garage.scrollIntoView({block:link === tape ? 'center' : 'nearest', behavior:'instant'});
-    garage.currentTime = start;
-    garage.play().catch(error => {
-      if (error.name !== 'AbortError') garage.focus();
+// The prints and contact strip link to the full photos even without the viewer.
+const viewer = document.querySelector('#skate-view');
+const shots = Array.from(document.querySelectorAll('#skate .shot'));
+function plainClick(event) {
+  return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+}
+if (viewer.showModal) {
+  const enlarged = viewer.querySelector('img');
+  document.querySelector('.skate-print figcaption').hidden = false;
+  let index = 0;
+  function viewShot(number) {
+    index = (number + shots.length) % shots.length;
+    const shot = shots[index];
+    enlarged.alt = shot.querySelector('img').alt;
+    enlarged.src = shot.href;
+    viewer.querySelector('.photo-bar span').textContent =
+      twoDigits(index + 1) + ' / ' + twoDigits(shots.length) + ' · ' + shot.dataset.caption;
+  }
+  for (const link of [...shots, document.querySelector('.skate-print figcaption a')]) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (!plainClick(event)) return;
+      event.preventDefault();
+      viewShot(shots.findIndex(shot => shot.href === link.href));
+      viewer.showModal();
     });
+  }
+  viewer.querySelector('.close-photo').addEventListener('click', () => viewer.close());
+  viewer.querySelector('.prev-photo').addEventListener('click', () => viewShot(index - 1));
+  viewer.querySelector('.next-photo').addEventListener('click', () => viewShot(index + 1));
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') viewShot(index - 1);
+    if (event.key === 'ArrowRight') viewShot(index + 1);
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+  let touch;
+  enlarged.addEventListener('touchstart', event => {
+    touch = event.touches.length === 1 ? event.touches[0] : null;
+  });
+  enlarged.addEventListener('touchend', event => {
+    if (!touch) return;
+    const dx = event.changedTouches[0].clientX - touch.clientX;
+    const dy = event.changedTouches[0].clientY - touch.clientY;
+    if (Math.abs(dx) > Math.max(45, Math.abs(dy))) viewShot(index + (dx < 0 ? 1 : -1));
   });
 }
-garage.addEventListener('timeupdate', () => {
-  const t = garage.currentTime;
-  for (const {link, start, end} of runs) {
-    if (t >= start && t < end) link.setAttribute('aria-current', 'time');
-    else link.removeAttribute('aria-current');
+
+// Each tape has its own jump points and playback indicator.
+const videos = document.querySelectorAll('.session video');
+for (const video of videos) {
+  const session = video.closest('.session');
+  const play = document.querySelector('a[href="#' + session.id + '"]');
+  const runs = Array.from(session.querySelectorAll('.runs a'), link => ({
+    link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
+  }));
+  for (const {link, start} of [{link:play, start:0}, ...runs]) {
+    link.addEventListener('click', event => {
+      if (!plainClick(event) || video.error) return;
+      event.preventDefault();
+      if (link === play) {
+        if (location.hash !== play.hash) history.pushState(null, '', play.hash);
+        video.focus({preventScroll:true});
+      }
+      video.scrollIntoView({block:link === play ? 'center' : 'nearest', behavior:'instant'});
+      video.currentTime = start;
+      video.play().catch(error => {
+        if (error.name !== 'AbortError') video.focus();
+      });
+    });
   }
-});
+  video.addEventListener('play', () => {
+    for (const other of videos) if (other !== video) other.pause();
+  });
+  video.addEventListener('timeupdate', () => {
+    for (const {link, start, end} of runs) {
+      if (video.currentTime >= start && video.currentTime < end) link.setAttribute('aria-current', 'time');
+      else link.removeAttribute('aria-current');
+    }
+  });
+}
 
 // A little printed message in the margin of the software column.
 const ascii = document.querySelector('.ascii');

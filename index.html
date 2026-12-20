@@ -20,8 +20,8 @@
   <link rel="preload" as="image" href="assets/masthead.webp?v=2">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/garage-ink.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=16">
-  <script defer src="zine.js?v=11"></script>
+  <link rel="stylesheet" href="style.css?v=17">
+  <script defer src="zine.js?v=12"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -134,14 +134,52 @@
           <h2 id="skate-title"><span>Skate</span> <br>or <span>die!</span></h2>
           <p>Skateboarding is part of who I am. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
           <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend squeezing in a few more tries before we get kicked out.</p>
-          <a class="more" href="#session">Watch me skate <svg class="icon down"><use href="#arrow"/></svg></a>
+          <a class="more play-mix" href="#mix">Watch me skate <svg class="icon down"><use href="#arrow"/></svg></a>
         </div>
         <figure class="skate-print">
-          <img src="assets/fritz-sequence.webp?v=2" width="1122" height="1402" loading="lazy" alt="Three frames of me skating over a concrete barrier. The middle frame shows the blue and white underside of my Flight deck.">
+          <a class="shot" href="assets/skate/concrete.webp" data-caption="Over the concrete">
+            <img src="assets/skate/concrete.webp" width="1720" height="1009" loading="lazy" alt="Black-and-white photo of me in the air above a graffiti-covered bank.">
+          </a>
+          <a class="shot" href="assets/skate/la-salle.webp" data-caption="La Salle">
+            <img src="assets/skate/la-salle.webp" width="1200" height="801" loading="lazy" alt="A low angle on my board in the air between the rail and the ledge at La Salle.">
+          </a>
+          <a class="shot" href="assets/skate/coping.webp" data-caption="On the coping">
+            <img src="assets/skate/coping.webp" width="1500" height="1001" loading="lazy" alt="Close-up of me leaning over the ramp with my pink deck against the coping.">
+          </a>
           <img class="scribble" src="assets/skate-arrow.svg" alt="" loading="lazy">
-          <figcaption>Skate art based on my portraits</figcaption>
+          <figcaption hidden><a href="assets/skate/concrete.webp">View all 6 photos <svg class="icon out"><use href="#arrow"/></svg></a></figcaption>
         </figure>
       </div>
+      <figure class="wrap session" id="mix">
+        <video id="trick-mix" width="720" height="720" controls playsinline preload="none"
+          poster="assets/skate/mix-poster.webp" src="assets/skate/fritz-mix.mp4"
+          aria-label="Fritz Seitz skating a ledge, a pole, a garage wall and a concrete pad">
+          <track kind="captions" srclang="en" label="English" src="assets/skate/fritz-mix.vtt">
+          <a href="assets/skate/fritz-mix.mp4">Watch the trick mix</a>
+        </video>
+        <figcaption>
+          <div class="tag">Fritz Seitz <b>//</b> Tape 01</div>
+          <h3>Trick mix<span>.</span></h3>
+          <div class="runs" role="group" aria-label="Jump to a trick in the mix">
+            <a href="assets/skate/fritz-mix.mp4#t=0" data-end="3"><img src="assets/skate/ledge-slide.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Ledge slide</a>
+            <a href="assets/skate/fritz-mix.mp4#t=3" data-end="6.3"><img src="assets/skate/pole-jam.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT3S">0:03.0</time> Pole jam</a>
+            <a href="assets/skate/fritz-mix.mp4#t=6.3" data-end="10.3"><img src="assets/skate/wall-plant.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT6.3S">0:06.3</time> Wall plant</a>
+            <a href="assets/skate/fritz-mix.mp4#t=10.3" data-end="12.7"><img src="assets/skate/ollie-up.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT10.3S">0:10.3</time> Ollie up</a>
+            <a href="assets/skate/fritz-mix.mp4#t=12.7" data-end="16.2"><img src="assets/skate/180-off.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT12.7S">0:12.7</time> 180 off</a>
+          </div>
+          <div class="negatives" role="group" aria-label="More skate photos">
+            <a class="shot" href="assets/skate/dusk.webp" data-caption="One more before dark">
+              <img src="assets/skate/dusk.webp" width="1500" height="1001" loading="lazy" alt="Grabbing my board in the air beside a backyard ramp at dusk.">
+            </a>
+            <a class="shot" href="assets/skate/crew.webp" data-caption="With the crew">
+              <img src="assets/skate/crew.webp" width="1080" height="1017" loading="lazy" alt="The three of us sitting together on a ledge with our boards.">
+            </a>
+            <a class="shot" href="assets/skate/snapped-deck.webp" data-caption="Snapped deck">
+              <img src="assets/skate/snapped-deck.webp" width="1237" height="1650" loading="lazy" alt="A board cracked right across the grip tape on the concrete.">
+            </a>
+          </div>
+        </figcaption>
+      </figure>
       <figure class="wrap session" id="session">
         <video id="garage" width="1280" height="720" controls playsinline preload="none"
           poster="assets/garage-session.webp" src="assets/fritz-garage.mp4"
@@ -150,9 +188,9 @@
           <a href="assets/fritz-garage.mp4">Watch the garage session</a>
         </video>
         <figcaption>
-          <div class="tag">Fritz Seitz <b>//</b> Five tricks</div>
+          <div class="tag">Fritz Seitz <b>//</b> Tape 02</div>
           <h3>Garage session<span>.</span></h3>
-          <div class="runs" role="group" aria-label="Jump to my tricks">
+          <div class="runs" role="group" aria-label="Jump to a trick in the garage session">
             <a href="assets/fritz-garage.mp4#t=0" data-end="2"><img src="assets/frontside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Frontside 180</a>
             <a href="assets/fritz-garage.mp4#t=2" data-end="3.5"><img src="assets/backside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT2S">0:02.0</time> Backside 180</a>
             <a href="assets/fritz-garage.mp4#t=3.5" data-end="5.3"><img src="assets/backside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT3.5S">0:03.5</time> Backside pop shove-it</a>
@@ -162,6 +200,15 @@
           <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
         </figcaption>
       </figure>
+      <dialog id="skate-view" aria-label="Skate photos">
+        <button class="close-photo" aria-label="Close photo" autofocus>×</button>
+        <img src="assets/skate/concrete.webp" loading="lazy" alt="">
+        <div class="photo-bar">
+          <button class="prev-photo" aria-label="Previous skate photo"><svg class="icon left"><use href="#arrow"/></svg></button>
+          <span aria-live="polite" aria-atomic="true"></span>
+          <button class="next-photo" aria-label="Next skate photo"><svg class="icon"><use href="#arrow"/></svg></button>
+        </div>
+      </dialog>
     </section>
     <section id="music" aria-labelledby="music-title">
       <div class="wrap spread">
