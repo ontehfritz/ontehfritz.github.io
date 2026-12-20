@@ -71,27 +71,37 @@ nav small { font:600 .54em var(--mono);color:var(--cyan);align-self:flex-start;m
   mask-image:linear-gradient(78deg,transparent 17%,#000 29%),linear-gradient(0deg,transparent,#000 1.8% 98%,transparent);
   mask-composite:intersect;
 }
-/* A second printing pass retains the shirt, deck, ripped paper and instrument colours. */
+/* A second printing pass retains the coloured scraps on the garage backdrop. */
 .collage:before {
   content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:url(assets/fritz-cover.webp?v=8) right center/cover no-repeat;
-  mask:url(assets/spot-ink.svg?v=2) center/100% 100% no-repeat;
+  background:url(assets/fritz-cover.webp?v=9) right center/cover no-repeat;
+  mask:url(assets/spot-ink.svg?v=3) center/100% 100% no-repeat;
   filter:contrast(1.13) saturate(.91);
 }
 .collage:after {
   content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
   background:radial-gradient(#0004 .65px,transparent .95px) 0 0/3px 3px,
-             url(assets/cover-sketch.svg) center/100% 100% no-repeat;
+             url(assets/cover-sketch.svg?v=2) center/100% 100% no-repeat;
   mask-image:linear-gradient(80deg,transparent 20%,black 39%);
 }
-.collage a { position:absolute;display:grid;place-items:center;z-index:2 }
+/* One photographic print keeps the board and both shoes in their original positions. */
+.air {
+  position:absolute;left:41%;top:-2%;width:28%;z-index:2;pointer-events:none;
+  --edge:clamp(1.2px,.23vw,5px);
+  --paper:#fff6df;
+  filter:drop-shadow(var(--edge) 0 var(--paper)) drop-shadow(calc(-1 * var(--edge)) 0 var(--paper))
+         drop-shadow(0 var(--edge) var(--paper)) drop-shadow(0 calc(-1 * var(--edge)) var(--paper))
+         drop-shadow(.5vw .4vw 0 #0b0909bf);
+}
+.air img { width:100%;mask:url(assets/air-cut.svg) center/100% 100% no-repeat }
+.collage a { position:absolute;display:grid;place-items:center;z-index:3 }
 .collage a span { opacity:0;transform:translateY(6px);padding:.45em .7em;background:var(--yellow);color:var(--ink);box-shadow:4px 4px var(--ink);text-transform:uppercase;font:600 clamp(11px,1vw,16px) var(--mono);white-space:nowrap }
 .collage a:is(:focus-visible,:hover) span { opacity:1;transform:rotate(-6deg) }
-.skater { inset:1% 17.5% 2% 29.5% }
+.skater { inset:1% 31% 1.5% 40% }
 .monitor { right:0;top:14%;height:29%;width:16% }
 .guitar { right:0;bottom:0;height:27%;width:16% }
 .sticker { right:2%;top:51%;height:22%;width:14% }
-/* A paste-up of the real frontside pop shove-it, just below my outstretched arm. */
+/* A frame of the frontside pop shove-it links straight to the garage session. */
 .tape {
   top:55%;left:71%;width:13%;padding:.44%;color:var(--ink);background:var(--cream);grid-template-columns:100%;
   transform:rotate(7deg);box-shadow:1px 4px 0 #090909b0;isolation:isolate;

@@ -27,10 +27,10 @@
     <path stroke-width="3.5" d="m1654 878 52-73-10 33 22-36m8 31 45-94-25 26m-91 86 10-8-17 32 42-55m48 10 38-41-23 36 26-23-52 59 50-45-58 66 61-50-50 58m-8-14 53-30m-33 38 35-20"/>
     <path stroke-width="4" d="m1657 884 39-28-12 20 27-21-9 32m48-299 24 21-8-33-14 38 24-21"/>
   </g>
-  <!-- Chalk marks echo the shape of the wheel and landing. -->
+  <!-- Short chalk strokes follow the board in the photograph. -->
   <g fill="none" stroke="#f8f5e9" stroke-linecap="round" stroke-linejoin="round">
-    <path stroke-width="6" d="M656 805q-33-9-63 0m59-24-83-28m96 10-31-39m599 72 53-15m-57-10 82-48m-91 30 23-31"/>
-    <path stroke-width="2" d="m590 750 58 26m-16-57 12 21m604 20 54-25m-96 86q52-9 99-37M794 843q-30-4-44-15m339 22q41-1 69-14"/>
-    <path stroke="#38e7e1" stroke-width="4" d="m640 783-39-11m638 9 42-18"/>
+    <path stroke-width="6" d="M748 796q-35-10-70-3m79-23-87-36m111 6-32-46m327 67 57-15m-65-10 80-53m-105 28 25-35"/>
+    <path stroke-width="2.5" d="m686 733 58 30m-1-74 14 20m323 25 56-34m-72 95q52-6 99-33M757 848q-21-17-19-30m261 18q54-11 70-38"/>
+    <path stroke="#38e7e1" stroke-width="5" d="m745 778-39-11m372-34 42-19"/>
   </g>
 </svg>
