@@ -24,10 +24,12 @@ GitHub Pages publishes the root of the `pages` branch. Keep `CNAME` and `.nojeky
 
 ## Update the cover
 
-The cover image in `index.html` and the spot colour layer in `style.css` share the same image URL. When replacing the art, update both URLs and the preload together. The shapes in `assets/spot-ink.svg` follow the original 1774 × 887 design. Check their alignment and the clickable areas on phone and desktop screens after changing the artwork.
+The cover image in `index.html` and the spot colour layer in `style.css` share the same image URL. When replacing the art, update both URLs and the preload together. The shapes in `assets/spot-ink.svg` and the pen drawings in `assets/cover-sketch.svg` follow the original 1774 × 887 design. Check their alignment and the clickable areas on phone and desktop screens after changing the artwork.
 
 ## Update a recording
 
 Each track in `index.html` has a public SoundCloud link, a numeric `data-track` ID, a title and a duration. When changing the opening track, update the first row, the iframe URL and title, and the direct link together. Leave autoplay off on page load. The track links also work without JavaScript.
 
-The site serves [DM Sans](assets/dm-sans-license.txt) and [IBM Plex Mono](assets/plex-mono-license.txt) locally.
+## Lettering
+
+Garage Ink is the hand-lettered font made for this zine. The [letter shapes](tools/garage_ink.py) include alternate drawings for double letters. After editing the strokes, run `uv run tools/garage_ink.py` to rebuild `assets/garage-ink.woff2`. The site serves the finished font alongside [DM Sans](assets/dm-sans-license.txt) and [IBM Plex Mono](assets/plex-mono-license.txt).

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 887" preserveAspectRatio="none">
+  <!-- Notebook scraps. Their position follows the cover's registration, including on the narrow crop. -->
+  <defs>
+    <pattern id="hatch" width="29" height="50" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path fill="none" stroke="#100f10" stroke-width="2.1" d="m3-2 1 56M10-2l-2 53M18-3l-2 55M26-1l-1 53"/>
+      <path stroke="#100f10" stroke-width="1.4" d="M13 6v21M22 15l-1 26"/>
+    </pattern>
+    <path id="top" d="M1365 0h252l-16 12-9 1-11 12-16 5-19 17-5-1-15 7-3 9-15 1-13 19-10-1-11 10-15-3-12 6-13-5-4 3-20-1-10-5-12 2-24-9 6-15-7-9 4-11-7-11 9-7-5-7 5-6Z"/>
+    <path id="side" d="M1774 484v403h-160l9-13 8-16 8-2-1-10 16-15 9-8 7-2 8-11 48-16-5-25-9-12 3-30 8-13 6-29 9-4 16-37-9-40 4-15-9-11-27 17-4-7 6-12-5-6 7-6 8-15 12-7-2-6 12-3 4-12 8-2-3-10Z"/>
+  </defs>
+  <use href="#top" fill="#f6f2e7" stroke="#f6f2e7" stroke-width="6"/>
+  <use href="#top" fill="url(#hatch)"/>
+  <g transform="rotate(-7 1471 44)" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#faf8ed" d="m1386 20 24 5 15-11 38-13 34 4 18 7 38 6-10 13 15 14-35 16-39 18-20-3-17 8-32-12-7-14-21-12 10-8Z"/>
+    <path fill="#131212" d="M1392 47q36-39 71-34c20 0 33 3 69 25l14 1-10 4 6 9-15-6c-52 48-105 11-124 4l-10 3 6-6Zm13-3Q1457 3 1523 42q-45 46-118 2Z" fill-rule="evenodd"/>
+    <path d="M1436 23Q1465 14 1492 24C1511 75 1423 82 1436 23Z" fill="#37eee7" stroke="#101010" stroke-width="4.5"/>
+    <path d="M1450 25q11-10 26 0c11 8 7 28-9 29s-27-13-17-29" fill="#100e10"/>
+    <circle cx="1455" cy="31" r="5.4" fill="white"/>
+    <path fill="none" stroke="#131212" stroke-width="3.3" d="M1399 37q60-61 143 2m-124-16-5-12m22 7-3-13m15 10-1-15m11 13 2-13m13 15 5-14m9 16 10-14m10 21 13-15m1 22 14-10m-116 35-10 7m20-2-8 12m18-8-4 11m17-7-3 11m19-11-1 8m16-11 6 10m9-14 12 8m-3-13 13 8"/>
+    <path fill="none" stroke="#171313" stroke-width="1.8" d="M1402 39q55-46 118 1m-93 14 4-13m-12 11 4-14m-10 11 4-12m29 7-4 4m10 0-7 6m11-2-6 5m12-1-1 8m7-7 4 4m2-9 6 6m-2-9 6 4m0-11 8 2m7-12 5 23m-1-20 5 15m2-14 3 10m-88 21q37 23 89-10"/>
+  </g>
+  <use href="#side" fill="#101011" stroke="#f6f2e7" stroke-width="5"/>
+  <g fill="none" stroke="#faf7ed" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="m1722 578 53-71-38 66 47-61-34 58 28-36-17 34 19-24m-24 111 24-20-29 37 29-26-42 50 47-40-57 65 49-42-53 61 33-28-31 38 15-11"/>
+    <path stroke-width="2" d="m1744 561 36-58m-25 70 24-42m-58 33 32-24m-10 4 20 11m-13-21 25 14m-19 79 20-12m-54 110 56-28m-54 41 32-22m-24-35 45 15m-38-26 48 15m-33-20 23 11"/>
+    <path stroke="#49efe5" stroke-width="7.5" d="m1650 882 75-102-4 37 41-64-33 94 1-37-80 72Z"/>
+    <path stroke-width="3.5" d="m1654 878 52-73-10 33 22-36m8 31 45-94-25 26m-91 86 10-8-17 32 42-55m48 10 38-41-23 36 26-23-52 59 50-45-58 66 61-50-50 58m-8-14 53-30m-33 38 35-20"/>
+    <path stroke-width="4" d="m1657 884 39-28-12 20 27-21-9 32m48-299 24 21-8-33-14 38 24-21"/>
+  </g>
+  <!-- Chalk marks echo the shape of the wheel and landing. -->
+  <g fill="none" stroke="#f8f5e9" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="6" d="M656 805q-33-9-63 0m59-24-83-28m96 10-31-39m599 72 53-15m-57-10 82-48m-91 30 23-31"/>
+    <path stroke-width="2" d="m590 750 58 26m-16-57 12 21m604 20 54-25m-96 86q52-9 99-37M794 843q-30-4-44-15m339 22q41-1 69-14"/>
+    <path stroke="#38e7e1" stroke-width="4" d="m640 783-39-11m638 9 42-18"/>
+  </g>
+</svg>
