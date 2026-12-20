@@ -11,15 +11,15 @@
   <meta property="og:url" content="https://fritzseitz.com/">
   <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
   <meta property="og:description" content="Skate or die! A personal zine about my family, skateboarding, my music as Garbage IN Garbage OUT and the software I’ve built.">
-  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=8">
+  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=9">
   <meta property="og:image:alt" content="Fritz Seitz, Issue 01. A cutout of me landing a backside 180 in a parking garage, with a frame from my skate video taped to the cover.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/fs.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/fs.svg?v=2" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/fritz-cover.webp?v=7" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/masthead.webp">
+  <link rel="preload" as="image" href="assets/masthead.webp?v=2">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=11">
-  <script defer src="zine.js?v=9"></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <script defer src="zine.js?v=10"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -32,7 +32,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a href="#home" class="logo" aria-label="Fritz Seitz home"><img src="assets/fs.svg" width="62" height="48" alt=""></a>
+      <a href="#home" class="logo" aria-label="Fritz Seitz home"><img src="assets/fs.svg?v=2" width="58" height="42" alt=""></a>
       <nav id="nav" aria-label="Main">
         <a href="#about"><small aria-hidden="true">01</small>About me</a>
         <a href="#skate"><small aria-hidden="true">02</small>Skating</a>
@@ -68,7 +68,7 @@
               <span>B&amp;W copy</span><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 5h16l-4-4M19 11H3l4 4"/></svg>
             </button>
           </div>
-          <h1 id="name"><img src="assets/masthead.webp" width="1525" height="1031" alt="Fritz Seitz" fetchpriority="high"></h1>
+          <h1 id="name"><img src="assets/masthead.webp?v=2" width="1200" height="800" alt="Fritz Seitz" fetchpriority="high"></h1>
         </div>
         <div class="lead">
           <p>I’m a dad, a staff software engineer and a skateboarder. I record as <a href="#music">Garbage IN Garbage OUT</a>.</p>
@@ -83,7 +83,7 @@
       <div class="wrap spread">
         <div class="copy">
           <div class="folio"><b>01</b> About me</div>
-          <h2 id="about-title">Hey, I’m Fritz<span>.</span></h2>
+          <h2 id="about-title">Hey, I’m <b>Fritz<span>.</span></b></h2>
           <p>My wife is <strong>Viara</strong>. <a class="family-link" href="https://julianseitz.com/">Julian<svg class="icon out"><use href="#arrow"/></svg></a> and <a class="family-link" href="https://raynorseitz.com/">Raynor<svg class="icon out"><use href="#arrow"/></svg></a> are my sons, and <strong>Keva</strong> is my daughter.</p>
           <p>I love that first photo with my kids. I barely made it into the second one. By the third, we got the whole family in.</p>
           <p>I’m Gen X. I love computers, I still have a soft spot for the Super Nintendo, and <em>Hackers</em> is one of my favourite movies.</p>
@@ -163,16 +163,26 @@
     </section>
     <section id="music" aria-labelledby="music-title">
       <div class="wrap spread">
-        <div class="copy">
+        <div class="music-art">
           <div class="folio"><b>03</b> My music</div>
-          <h2 id="music-title">Garbage <span>IN</span><br>Garbage <span>OUT</span></h2>
-          <p>I make music under the name <strong>Garbage IN Garbage OUT</strong>. I’ve played heavy guitar for years. I love straight edge hardcore, thrash and death metal. Give me a synth and a groovebox and I’ll spend all night making electronic music, too.</p>
-          <a class="more" href="https://soundcloud.com/garbageingarbageout">All my music on SoundCloud <svg class="icon out"><use href="#arrow"/></svg></a>
+          <h2 id="music-title">
+            <span class="band">Garbage <b>IN</b></span>
+            <span class="screen" aria-hidden="true">
+              <img src="assets/gigo-crt.webp" width="326" height="332" loading="lazy" alt="">
+              <span class="readout" hidden><span id="track-number"></span><span id="track-length"></span></span>
+            </span>
+            <span class="band">Garbage <b>OUT</b></span>
+          </h2>
         </div>
         <div class="recordings">
           <div class="sleeve">
             <img src="assets/print-music.webp?v=2" width="1440" height="480" loading="lazy" alt="My green eight-string guitar in a collage with a synth, a groovebox and a concert crowd.">
-            <span class="tag">Recordings</span>
+            <span class="tag">
+              <svg width="26" height="17" viewBox="0 0 26 17" aria-hidden="true">
+                <path fill="currentColor" fill-rule="evenodd" d="M0 0H26V17H0ZM4 3V10H22V3ZM5 16H21L19 12H7Z"/>
+                <g fill="currentColor"><circle cx="8" cy="6.5" r="2.5"/><circle cx="18" cy="6.5" r="2.5"/></g>
+              </svg> Recordings
+            </span>
           </div>
           <div class="playlist">
             <iframe id="player" title="SoundCloud player for Depredated by Corporruption - Orientation to Corporruption" loading="lazy" height="166" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F35065162&amp;visual=false&amp;color=%23dc391f&amp;auto_play=false&amp;show_artwork=false&amp;show_comments=false&amp;show_playcount=false&amp;show_user=true&amp;sharing=false&amp;buying=false&amp;download=false"></iframe>
@@ -185,13 +195,17 @@
             <a id="track-link" href="https://soundcloud.com/garbageingarbageout/depredated-by-corporruption">Open on SoundCloud <svg class="icon out"><use href="#arrow"/></svg></a>
           </div>
         </div>
+        <div class="copy">
+          <p>I record as <strong>Garbage IN Garbage OUT</strong>. I’ve played heavy guitar for years. I love straight edge hardcore, thrash and death metal. Give me a synth and a groovebox and I’ll spend all night making electronic music, too.</p>
+          <a class="more" href="https://soundcloud.com/garbageingarbageout">All my music on SoundCloud <svg class="icon out"><use href="#arrow"/></svg></a>
+        </div>
       </div>
     </section>
     <section id="code" class="paper" aria-labelledby="code-title">
       <div class="wrap spread">
         <div class="copy">
           <div class="folio"><b>04</b> Software engineering</div>
-          <h2 id="code-title">Code <span>&amp;</span><br>collaboration<span>.</span></h2>
+          <h2 id="code-title"><b>Code</b> <span>&amp;</span><br>collaboration<span>.</span></h2>
           <p>I’m a staff software engineer. I love writing code, talking through how a system should work and building teams where people teach each other.</p>
           <p><strong>demarkus</strong> is my passion project at Latebit. It’s all about the flow of knowledge and metadata.</p>
           <div class="knowledge">
@@ -267,7 +281,7 @@
     </section>
   </main>
   <footer><div class="wrap bar">
-    <a class="logo" href="#home" aria-label="Fritz Seitz home"><img src="assets/fs.svg" alt="" width="45" height="35"></a>
+    <a class="logo" href="#home" aria-label="Fritz Seitz home"><img src="assets/fs.svg?v=2" alt="" width="58" height="42"></a>
     <span>© 2026 Fritz Seitz</span>
     <a href="https://github.com/latebit-io">Latebit on GitHub <svg class="icon out"><use href="#arrow"/></svg></a>
     <a href="#home">Back to top <svg class="icon up"><use href="#arrow"/></svg></a>

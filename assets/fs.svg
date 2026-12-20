@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="#c3ff00">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 84">
   <title>FS</title>
-  <path d="m9 15 10-6L61 3l-3 4 6-1-9 10-23 4-5 13 21-4-6 9-3 1 2 2-18 4-9 22-3 1-3 6-1-3-5 2 2-13 5-14-5 1 6-11 3-1 6-13-9 1 2-4-6 1Z"/>
-  <path d="M98 10 84 24l1-6c-10 1-23 6-25 10 9 1 26 1 27 7 3 10-19 21-40 26l-15 2 4-4-8 1 6-3-7-1 9-9 3 2c9-1 27-7 30-10-7 0-21 0-24-4C36 22 74 6 87 6l9-2-2 3Z"/>
-  <path d="M21 70q29-10 65-11l-11 3 6 1-12 2q-27 3-53 13l6-5-5 1Zm17 5 27-6-9 3z"/>
+  <g transform="rotate(-5 32 40)">
+    <path fill="#f9f7ee" d="M4 5 18 2 24 4 34 2 45 4 60 3 61 28 58 49 60 76 41 75 36 77 31 75 5 77 4 62 6 50 3 34Z"/>
+    <path fill="#121112" d="M11 11H54V29H43V21H34V36H48V46H34V57H40V68H11V57H16V21H11Z"/>
+  </g>
+  <g transform="rotate(3 84 46)">
+    <path fill="#171516" stroke="#f9f7ee" stroke-width="2" d="M56 9 71 11 78 9 93 12 110 10 113 30 111 46 113 63 111 79 94 78 84 81 69 78 54 80 56 55 53 47Z"/>
+    <defs><path id="s" d="M68 18H94V23H99V34H87V29H76V38H94V43H100V66H94V71H68V66H62V55H75V60H87V50H68V45H62V23H68Z"/></defs>
+    <use href="#s" fill="#33e2e5"/>
+    <use href="#s" x="6" style="fill:#ff4430"/>
+    <use href="#s" x="3" fill="#fffaf2"/>
+  </g>
 </svg>

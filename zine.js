@@ -163,7 +163,19 @@ ascii.addEventListener('click', () => {
 let player = document.querySelector('#player');
 const tracks = Array.from(document.querySelectorAll('[data-track]'));
 const direct = document.querySelector('#track-link');
-tracks[0].setAttribute('aria-current','true');
+const screenArt = document.querySelector('.screen img');
+const readout = document.querySelector('.readout');
+function selectTrack(track) {
+  for (const item of tracks) item.removeAttribute('aria-current');
+  track.setAttribute('aria-current', 'true');
+  direct.href = track.href;
+  const number = track.querySelector('span').textContent;
+  screenArt.dataset.channel = number;
+  readout.querySelector('#track-number').textContent = 'TRK ' + number;
+  readout.querySelector('#track-length').textContent = track.querySelector('time').textContent;
+  readout.hidden = false;
+}
+selectTrack(tracks[0]);
 for (const track of tracks) {
   track.addEventListener('click', e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
@@ -171,10 +183,15 @@ for (const track of tracks) {
     const url = new URL(player.src);
     url.searchParams.set('url', 'https://api.soundcloud.com/tracks/' + track.dataset.track);
     url.searchParams.set('auto_play', 'true');
-    for (const item of tracks) item.removeAttribute('aria-current');
-    track.setAttribute('aria-current', 'true');
+    selectTrack(track);
+    if (!reducedMotion.matches && screenArt.animate) {
+      screenArt.animate([
+        {transform:'translateY(-9%) skewX(-6deg) scale(1.25)'},
+        {transform:'translateY(5%) skewX(3deg) scale(1.18)'},
+        {transform:'none'}
+      ], {duration:280, easing:'steps(6)'});
+    }
     const title = track.querySelector('strong').textContent;
-    direct.href = track.href;
     // A fresh frame stops the old song without adding it to the Back history.
     const next = player.cloneNode(false);
     next.title = 'SoundCloud player for ' + title;
