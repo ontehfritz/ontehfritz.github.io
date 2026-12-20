@@ -8,7 +8,7 @@
 - [About me](https://fritzseitz.com/#about) opens with my kids and me. The family album has six photos with metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
 - [Skate or die!](https://fritzseitz.com/#skate) has five of my skate photos. Open any print in the collage or the filmstrip and swipe or use the arrow keys to see the rest.
-- [Skate tape](https://fritzseitz.com/#session) starts with five tricks on the garage ledge. Next I boardslide and hit the pole jam in one line, ollie up and shuvit in the next, then finish with a wall plant. Pick a frame to replay a trick or line. English captions are available.
+- [Skate tape](https://fritzseitz.com/#session) starts in the garage. After the heelflip, I ollie up onto the ledge and land an ollie impossible off it. Then it’s outside for a boardslide and pole jam, followed by an ollie up and shuvit. I finish with a wall plant. Pick a frame to replay a trick or line. English captions are available.
 - [Music](https://fritzseitz.com/#music) starts with **Depredated by Corporruption - Orientation to Corporruption**. Choosing a song loads it in SoundCloud and changes the CRT artwork, track number and duration. Use the direct link if the embed is blocked.
 - [Software](https://fritzseitz.com/#code) features [demarkus](https://github.com/latebit-io/demarkus) and related projects at [Latebit](https://github.com/latebit-io). Tap the graph to replay the flow of knowledge and metadata through demarkus. The graph stays still with reduced motion enabled.
 
