@@ -27,7 +27,7 @@ document.addEventListener('keydown', e => {
 });
 
 // Preserve links to the previous edition without recreating its pop-ups.
-const oldSections = new Map([['#deck','#skate'], ['#arcade','#about'], ['#issues','#about'], ['#terminal','#code']]);
+const oldSections = new Map([['#deck','#skate'], ['#arcade','#about'], ['#issues','#about'], ['#terminal','#code'], ['#mix','#session']]);
 function resolveSection() {
   const destination = oldSections.get(location.hash);
   if (destination) {
@@ -155,39 +155,35 @@ if (viewer.showModal) {
   });
 }
 
-// Each tape has its own jump points and playback indicator.
-const videos = document.querySelectorAll('.session video');
-for (const video of videos) {
-  const session = video.closest('.session');
-  const play = document.querySelector('a[href="#' + session.id + '"]');
-  const runs = Array.from(session.querySelectorAll('.runs a'), link => ({
-    link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
-  }));
-  for (const {link, start} of [{link:play, start:0}, ...runs]) {
-    link.addEventListener('click', event => {
-      if (!plainClick(event) || video.error) return;
-      event.preventDefault();
-      if (link === play) {
-        if (location.hash !== play.hash) history.pushState(null, '', play.hash);
-        video.focus({preventScroll:true});
-      }
-      video.scrollIntoView({block:link === play ? 'center' : 'nearest', behavior:'instant'});
-      video.currentTime = start;
-      video.play().catch(error => {
-        if (error.name !== 'AbortError') video.focus();
-      });
-    });
-  }
-  video.addEventListener('play', () => {
-    for (const other of videos) if (other !== video) other.pause();
-  });
-  video.addEventListener('timeupdate', () => {
-    for (const {link, start, end} of runs) {
-      if (video.currentTime >= start && video.currentTime < end) link.setAttribute('aria-current', 'time');
-      else link.removeAttribute('aria-current');
+// The cover and skate section both start the same continuous tape.
+const video = document.querySelector('#session video');
+const runs = Array.from(document.querySelectorAll('.runs a'), link => ({
+  link, start: Number(link.hash.slice(3)), end: Number(link.dataset.end)
+}));
+function playFrom(link, start) {
+  link.addEventListener('click', event => {
+    if (!plainClick(event) || video.error) return;
+    event.preventDefault();
+    const fromCoverOrIntro = link.hash === '#session';
+    if (fromCoverOrIntro) {
+      if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+      video.focus({preventScroll:true});
     }
+    video.scrollIntoView({block:fromCoverOrIntro ? 'center' : 'nearest', behavior:'instant'});
+    video.currentTime = start;
+    video.play().catch(error => {
+      if (error.name !== 'AbortError') video.focus();
+    });
   });
 }
+for (const link of document.querySelectorAll('a[href="#session"]')) playFrom(link, 0);
+for (const {link, start} of runs) playFrom(link, start);
+video.addEventListener('timeupdate', () => {
+  for (const {link, start, end} of runs) {
+    if (video.currentTime >= start && video.currentTime < end) link.setAttribute('aria-current', 'time');
+    else link.removeAttribute('aria-current');
+  }
+});
 
 // A little printed message in the margin of the software column.
 const ascii = document.querySelector('.ascii');

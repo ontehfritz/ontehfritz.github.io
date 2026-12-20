@@ -11,17 +11,17 @@
   <meta property="og:url" content="https://fritzseitz.com/">
   <meta property="og:title" content="Fritz Seitz — Personal Zine, Issue 01">
   <meta property="og:description" content="Skate or die! A personal zine about my family, skateboarding, my music as Garbage IN Garbage OUT and the software I’ve built.">
-  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=12">
-  <meta property="og:image:alt" content="Fritz Seitz, Issue 01. A cutout of me midair above my flipping board, with a frame from my garage session taped to the cover.">
+  <meta property="og:image" content="https://fritzseitz.com/assets/fritz-social.jpg?v=13">
+  <meta property="og:image:alt" content="Fritz Seitz, Issue 01. Me midair above my flipping board, with my desk, the Garbage IN Garbage OUT face and a frame from my garage session.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/fs.svg?v=2" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/fritz-air.jpg" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/fritz-cover.webp?v=9">
+  <link rel="preload" as="image" href="assets/fritz-cover.webp?v=10">
   <link rel="preload" as="image" href="assets/masthead.webp?v=2">
   <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/garage-ink.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=17">
-  <script defer src="zine.js?v=12"></script>
+  <link rel="stylesheet" href="style.css?v=18">
+  <script defer src="zine.js?v=13"></script>
 </head>
 <body id="home">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -51,15 +51,19 @@
   <main id="content">
     <section class="cover" aria-labelledby="name">
       <div class="collage">
-        <img src="assets/fritz-cover.webp?v=9" width="1774" height="887" alt="">
+        <img src="assets/fritz-cover.webp?v=10" width="1774" height="887" alt="">
         <div class="air">
           <img src="assets/fritz-air.jpg" width="560" height="1000" fetchpriority="high" alt="A cutout from a photo of me skating in a black T-shirt and khaki shorts, knees tucked high as my board flips beneath me.">
         </div>
         <a class="skater" href="#skate"><span>Why I skate</span></a>
         <a class="monitor" href="#code"><span>My code</span></a>
+        <a class="gigo" href="#music" aria-label="Garbage IN Garbage OUT music">
+          <img src="assets/gigo-crt.webp" width="326" height="332" alt="">
+          <span>My music</span>
+        </a>
         <a class="guitar" href="#music"><span>My music</span></a>
         <a class="sticker" href="#tofu"><span>Tofu!</span></a>
-        <a class="tape" href="#session" aria-label="Play my garage session">
+        <a class="tape" href="#session" aria-label="Play my skate tape">
           <img src="assets/frontside-shove.webp" width="536" height="424" alt="">
           <b>Play tape</b>
         </a>
@@ -134,7 +138,7 @@
           <h2 id="skate-title"><span>Skate</span> <br>or <span>die!</span></h2>
           <p>Skateboarding is part of who I am. Give me a stretch of concrete and one trick I can’t quite land, and there goes the afternoon.</p>
           <p>Sometimes it’s a quick Sunday pole jam. Sometimes it’s me and a friend squeezing in a few more tries before we get kicked out.</p>
-          <a class="more play-mix" href="#mix">Watch me skate <svg class="icon down"><use href="#arrow"/></svg></a>
+          <a class="more" href="#session">Watch me skate <svg class="icon down"><use href="#arrow"/></svg></a>
         </div>
         <figure class="skate-print">
           <a class="shot" href="assets/skate/concrete.webp" data-caption="Over the concrete">
@@ -147,59 +151,40 @@
             <img src="assets/skate/coping.webp" width="1500" height="1001" loading="lazy" alt="Close-up of me leaning over the ramp with my pink deck against the coping.">
           </a>
           <img class="scribble" src="assets/skate-arrow.svg" alt="" loading="lazy">
-          <figcaption hidden><a href="assets/skate/concrete.webp">View all 6 photos <svg class="icon out"><use href="#arrow"/></svg></a></figcaption>
+          <figcaption hidden><a href="assets/skate/concrete.webp">View all 5 photos <svg class="icon out"><use href="#arrow"/></svg></a></figcaption>
         </figure>
       </div>
-      <figure class="wrap session" id="mix">
-        <video id="trick-mix" width="720" height="720" controls playsinline preload="none"
-          poster="assets/skate/mix-poster.webp" src="assets/skate/fritz-mix.mp4"
-          aria-label="Fritz Seitz skating a ledge, a pole, a garage wall and a concrete pad">
-          <track kind="captions" srclang="en" label="English" src="assets/skate/fritz-mix.vtt">
-          <a href="assets/skate/fritz-mix.mp4">Watch the trick mix</a>
-        </video>
-        <figcaption>
-          <div class="tag">Fritz Seitz <b>//</b> Tape 01</div>
-          <h3>Trick mix<span>.</span></h3>
-          <div class="runs" role="group" aria-label="Jump to a trick in the mix">
-            <a href="assets/skate/fritz-mix.mp4#t=0" data-end="3"><img src="assets/skate/ledge-slide.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Ledge slide</a>
-            <a href="assets/skate/fritz-mix.mp4#t=3" data-end="6.3"><img src="assets/skate/pole-jam.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT3S">0:03.0</time> Pole jam</a>
-            <a href="assets/skate/fritz-mix.mp4#t=6.3" data-end="10.3"><img src="assets/skate/wall-plant.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT6.3S">0:06.3</time> Wall plant</a>
-            <a href="assets/skate/fritz-mix.mp4#t=10.3" data-end="12.7"><img src="assets/skate/ollie-up.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT10.3S">0:10.3</time> Ollie up</a>
-            <a href="assets/skate/fritz-mix.mp4#t=12.7" data-end="16.2"><img src="assets/skate/180-off.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT12.7S">0:12.7</time> 180 off</a>
-          </div>
-          <div class="negatives" role="group" aria-label="More skate photos">
-            <a class="shot" href="assets/skate/dusk.webp" data-caption="One more before dark">
-              <img src="assets/skate/dusk.webp" width="1500" height="1001" loading="lazy" alt="Grabbing my board in the air beside a backyard ramp at dusk.">
-            </a>
-            <a class="shot" href="assets/skate/crew.webp" data-caption="With the crew">
-              <img src="assets/skate/crew.webp" width="1080" height="1017" loading="lazy" alt="The three of us sitting together on a ledge with our boards.">
-            </a>
-            <a class="shot" href="assets/skate/snapped-deck.webp" data-caption="Snapped deck">
-              <img src="assets/skate/snapped-deck.webp" width="1237" height="1650" loading="lazy" alt="A board cracked right across the grip tape on the concrete.">
-            </a>
-          </div>
-        </figcaption>
-      </figure>
-      <figure class="wrap session" id="session">
+      <div class="wrap session" id="session">
         <video id="garage" width="1280" height="720" controls playsinline preload="none"
-          poster="assets/garage-session.webp" src="assets/fritz-garage.mp4"
-          aria-label="Fritz Seitz skating a ledge in a parking garage, from a frontside 180 to a heelflip">
-          <track kind="captions" srclang="en" label="English" src="assets/fritz-garage.vtt">
-          <a href="assets/fritz-garage.mp4">Watch the garage session</a>
+          poster="assets/garage-session.webp" src="assets/skate/fritz-session.mp4"
+          aria-label="Fritz Seitz skating a garage ledge, a boardslide into a pole jam, an ollie up and shuvit, and a wall plant">
+          <track kind="captions" srclang="en" label="English" src="assets/skate/fritz-session.vtt">
+          <a href="assets/skate/fritz-session.mp4">Watch my skate tape</a>
         </video>
-        <figcaption>
-          <div class="tag">Fritz Seitz <b>//</b> Tape 02</div>
-          <h3>Garage session<span>.</span></h3>
-          <div class="runs" role="group" aria-label="Jump to a trick in the garage session">
-            <a href="assets/fritz-garage.mp4#t=0" data-end="2"><img src="assets/frontside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Frontside 180</a>
-            <a href="assets/fritz-garage.mp4#t=2" data-end="3.5"><img src="assets/backside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT2S">0:02.0</time> Backside 180</a>
-            <a href="assets/fritz-garage.mp4#t=3.5" data-end="5.3"><img src="assets/backside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT3.5S">0:03.5</time> Backside pop shove-it</a>
-            <a href="assets/fritz-garage.mp4#t=5.3" data-end="7.5"><img src="assets/frontside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT5.3S">0:05.3</time> Frontside pop shove-it</a>
-            <a href="assets/fritz-garage.mp4#t=7.5" data-end="10.5"><img src="assets/heelflip.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT7.5S">0:07.5</time> Heelflip</a>
+        <div class="chapters">
+          <div class="tag">Fritz Seitz <b>//</b> 10 tricks</div>
+          <h3>Skate tape<span>.</span></h3>
+          <div class="runs" role="group" aria-label="Jump to a trick or line">
+            <a href="assets/skate/fritz-session.mp4#t=0" data-end="2"><img src="assets/frontside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT0S">0:00.0</time> Frontside 180</a>
+            <a href="assets/skate/fritz-session.mp4#t=2" data-end="3.5"><img src="assets/backside-180.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT2S">0:02.0</time> Backside 180</a>
+            <a href="assets/skate/fritz-session.mp4#t=3.5" data-end="5.3"><img src="assets/backside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT3.5S">0:03.5</time> Backside pop shove-it</a>
+            <a href="assets/skate/fritz-session.mp4#t=5.3" data-end="7.5"><img src="assets/frontside-shove.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT5.3S">0:05.3</time> Frontside pop shove-it</a>
+            <a href="assets/skate/fritz-session.mp4#t=7.5" data-end="10.5"><img src="assets/heelflip.webp" width="536" height="424" loading="lazy" alt=""><time datetime="PT7.5S">0:07.5</time> Heelflip</a>
+            <a href="assets/skate/fritz-session.mp4#t=10.5" data-end="19.6"><img src="assets/skate/boardslide.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT10.5S">0:10.5</time> Boardslide + pole jam</a>
+            <a href="assets/skate/fritz-session.mp4#t=19.6" data-end="24.4"><img src="assets/skate/ollie-up.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT19.6S">0:19.6</time> Ollie up + shuvit</a>
+            <a href="assets/skate/fritz-session.mp4#t=24.4" data-end="28.4"><img src="assets/skate/wall-plant.webp" width="336" height="266" loading="lazy" alt=""><time datetime="PT24.4S">0:24.4</time> Wall plant</a>
           </div>
           <a class="more" href="#music"><svg class="icon"><use href="#waves"/></svg>What I record</a>
-        </figcaption>
-      </figure>
+        </div>
+        <div class="negatives" role="group" aria-label="More skate photos">
+          <a class="shot" href="assets/skate/dusk.webp" data-caption="One more before dark">
+            <img src="assets/skate/dusk.webp" width="1500" height="1001" loading="lazy" alt="Grabbing my board in the air beside a backyard ramp at dusk.">
+          </a>
+          <a class="shot" href="assets/skate/snapped-deck.webp" data-caption="Snapped deck">
+            <img src="assets/skate/snapped-deck.webp" width="1237" height="1650" loading="lazy" alt="A board cracked right across the grip tape on the concrete.">
+          </a>
+        </div>
+      </div>
       <dialog id="skate-view" aria-label="Skate photos">
         <button class="close-photo" aria-label="Close photo" autofocus>×</button>
         <img src="assets/skate/concrete.webp" loading="lazy" alt="">
