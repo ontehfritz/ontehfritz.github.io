@@ -306,8 +306,8 @@ h2 { font:400 clamp(42px,5.25vw,90px)/1 var(--marker);text-transform:uppercase;m
 .skate-print figcaption a:hover { background:var(--cyan) }
 .skate-print figcaption .icon { width:1em;height:1em }
 .negatives {
-  display:grid;grid-template-columns:1.42fr .8fr;gap:2%;position:relative;transform:rotate(1.6deg);
-  width:min(80%,500px);justify-self:center;
+  display:grid;grid-template-columns:1.1fr .75fr;gap:2%;position:relative;transform:rotate(1.6deg);
+  width:min(74%,440px);justify-self:center;
   padding:4.4% 2%;background:#171614;box-shadow:0 0 0 1px #ffffff54,3px 6px 6px #0008;
 }
 .negatives:before,.negatives:after {
@@ -316,9 +316,8 @@ h2 { font:400 clamp(42px,5.25vw,90px)/1 var(--marker);text-transform:uppercase;m
 }
 .negatives:after { top:auto;bottom:3% }
 .negatives .shot { min-width:0 }
-.negatives .shot:first-child { aspect-ratio:1.42 }
+.negatives .shot:first-child img { height:auto }
 .negatives .shot:not(:first-child) img { position:absolute;inset:0 }
-.negatives .shot:first-child img { object-position:right }
 .negatives .shot:is(:hover,:focus-visible) { transform:scale(1.08) rotate(-3deg);z-index:1;outline:3px solid var(--yellow) }
 html:has(#skate-view[open]) { overflow:hidden }
 #skate-view {
