@@ -4,7 +4,7 @@
 
 ## Inside the zine
 
-- The cover uses a black-and-white print with spots of colour. The skater, computer, guitar and tofu sticker jump to their stories. Tap **Play tape** for the garage session or the barcode for a full black-and-white photocopy of the zine.
+- The cover uses a black-and-white print with spots of colour. The skater, computer, guitar and tofu sticker jump to their stories. Tap **Play tape** for the garage session.
 - [About me](https://fritzseitz.com/#about) opens with my kids and me. The family album has six photos with metadata removed. Tap the photos, use the buttons or focus the album and press the left and right arrow keys.
 - Tap the block next to [“I’m vegan, tofu is amazing.”](https://fritzseitz.com/#tofu) to spin it. With reduced motion, a tap changes faces instantly.
 - [Skate or die!](https://fritzseitz.com/#skate) is about what skating means to me. The cover and three-frame print are AI illustrations based on my portraits. The cover takes its pose from the backside 180 in my garage session.

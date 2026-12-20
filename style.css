@@ -118,26 +118,16 @@ nav small { font:600 .54em var(--mono);color:var(--cyan);align-self:flex-start;m
 .tape:is(:hover,:focus-visible) b { background:var(--phosphor) }
 .intro { position:relative;pointer-events:none;display:flex;flex-direction:column;justify-content:center;min-height:clamp(540px,44vw,900px);padding-block:clamp(38px,3.4vw,72px) clamp(46px,4.3vw,88px) }
 .identity,.lead { width:min(37vw,660px);pointer-events:auto }
-/* The barcode switches between the two prints of this issue. */
 .issue {
   width:fit-content;display:flex;align-items:center;gap:.85em;
   color:var(--cream);font:600 clamp(10px,.85vw,16px)/1 var(--mono);
 }
 .issue b { font:700 2.8em/.95 var(--press);letter-spacing:-.065em;white-space:nowrap }
 .issue > span { padding-left:.9em;border-left:1px solid;font-size:.9em;line-height:1.32;letter-spacing:.07em;text-transform:uppercase }
-.edition {
-  position:relative;display:flex;align-items:flex-end;justify-content:center;gap:.7em;
-  width:10em;min-height:max(44px,3.8em);padding-bottom:.47em;transform:rotate(-2deg);
-  color:var(--ink);font:inherit;text-transform:uppercase;isolation:isolate;
+.issue:after {
+  content:"";width:10em;height:2.6em;transform:rotate(-2deg);
+  background:var(--cream) url(assets/issue.svg) center/100% 75% no-repeat;
 }
-.edition:before {
-  content:"";position:absolute;inset:.18em 0;z-index:-1;
-  background:var(--cream) url(assets/issue.svg) top .3em center/100% calc(100% - 1.65em) no-repeat;
-  box-shadow:2px 2px var(--ink);
-}
-.edition svg { width:1.3em;height:1em }
-.edition:is(:hover,:focus-visible) { transform:rotate(2deg) scale(1.06) }
-.edition:is(:hover,:focus-visible):before { background-color:var(--cyan) }
 .tag { gap:12px;text-transform:uppercase;font:600 clamp(12px,.94vw,16px)/1.28 var(--mono);letter-spacing:.11em }
 .tag b,h2 span { color:var(--yellow) }
 h1 { max-width:605px;width:92%;margin:4% 0 5% -1%;transform:rotate(-1.6deg) }
@@ -539,41 +529,6 @@ footer a .icon { color:var(--yellow) }
   .photos button { width:34px }
   .runs a { font-size:13px;gap:7px }
 }
-/* Flip the cover over to a black-ink edition on light copier stock. */
-.photocopy { filter:grayscale(1);--yellow:#fff;--cream:#faf9f5;--phosphor:#fff;--cyan:#fff }
-.photocopy header,.photocopy .cover,.photocopy .paper:before {
-  background:linear-gradient(#fffefbea,#ecebe6df),url(assets/grain.svg);
-  color:var(--ink);
-}
-.photocopy header { border-color:var(--ink) }
-.photocopy .issue,.photocopy .listen .icon,.photocopy nav small,.photocopy .lead p a,
-.photocopy .paper h2 span,.photocopy .paper .more .icon { color:var(--ink) }
-.photocopy #menu span { background:var(--ink) }
-.photocopy .logo img,.photocopy h1 img { filter:contrast(1.45) drop-shadow(1px 2px 0 var(--ink)) }
-.photocopy .collage:before { content:none }
-.photocopy .cover:before { filter:brightness(0);opacity:.6 }
-.photocopy .lead p { text-shadow:none }
-.photocopy .lead p a,.photocopy .family-link { text-decoration-color:currentColor }
-.photocopy .lead .button { border:2px solid var(--ink);box-shadow:3px 3px var(--ink) }
-.photocopy .outline .icon { color:inherit }
-.photocopy .edition:before { outline:1px solid }
-.photocopy header a:is(:hover,:focus-visible),.photocopy .lead p a:hover { color:var(--ink);text-decoration:underline }
-.photocopy .collage > img {
-  mask-image:none;filter:grayscale(1) brightness(1.12) contrast(1.65);
-  clip-path:polygon(29% 0,30% 5%,28% 15%,29% 19%,26% 26%,27% 40%,28.5% 51%,28% 58%,25% 66%,22% 87%,17% 100%,100% 100%,100% 0);
-}
-@media(min-width:741px) and (max-width:1150px) {
-  .photocopy .collage > img {
-    clip-path:polygon(29% 0,30% 5%,28% 15%,29% 19%,27% 26%,28% 40%,26% 53%,27% 66%,24% 87%,21% 100%,100% 100%,100% 0);
-  }
-}
-.photocopy .skate-print img:first-child,.photocopy .sleeve img,.photocopy .repository img { filter:grayscale(1) contrast(1.6) }
-.photocopy .skate-print .scribble { filter:brightness(4) drop-shadow(3px 3px 0 black) }
-.photocopy .prints img { filter:contrast(1.18) }
-.photocopy .projects a:hover { text-decoration:underline }
-.photocopy .tracks a[aria-current],.photocopy .runs a[aria-current] { background:var(--ink);color:white;text-decoration:underline }
-.photocopy .knowledge .hub text { fill:white }
-.photocopy :focus-visible { outline:3px double currentColor }
 @media(prefers-reduced-motion:reduce) {
   :root { scroll-behavior:auto }
   *,*::before,*::after { animation:none!important;transition:none!important }

@@ -1,13 +1,5 @@
 'use strict';
 
-const edition = document.querySelector('.edition');
-edition.hidden = false;
-edition.addEventListener('click', () => {
-  const mono = document.body.classList.toggle('photocopy');
-  edition.querySelector('span').textContent = mono ? 'Colour' : 'B&W copy';
-  edition.setAttribute('aria-label', mono ? 'Switch to the colour edition' : 'Switch to the black and white photocopy edition');
-});
-
 // Each section has a permanent URL. The navigation also works without scripts.
 const menu = document.querySelector('#menu');
 const nav = document.querySelector('#nav');
