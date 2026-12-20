@@ -71,11 +71,11 @@ nav small { font:600 .54em var(--mono);color:var(--cyan);align-self:flex-start;m
   mask-image:linear-gradient(78deg,transparent 17%,#000 29%),linear-gradient(0deg,transparent,#000 1.8% 98%,transparent);
   mask-composite:intersect;
 }
-/* A second printing pass retains the shirt, ripped paper and instrument colours. */
+/* A second printing pass retains the shirt, deck, ripped paper and instrument colours. */
 .collage:before {
   content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:url(assets/fritz-cover.webp?v=7) right center/cover no-repeat;
-  mask:url(assets/spot-ink.svg) center/100% 100% no-repeat;
+  background:url(assets/fritz-cover.webp?v=8) right center/cover no-repeat;
+  mask:url(assets/spot-ink.svg?v=2) center/100% 100% no-repeat;
   filter:contrast(1.13) saturate(.91);
 }
 .collage:after {
